@@ -18,6 +18,14 @@ jobs:
       - name: Extract version from tag
         id: get_version
         run: echo "VERSION=${GITHUB_REF#refs/tags/v}" >> $GITHUB_OUTPUT
+
+      - name: Reject personal-range GUIDs
+        run: |
+          # 2001000000-2001009999 is the community registry's personal-use range; mod.io reviewers flag it
+          if grep -rnE '\b200100[0-9]{4}\b' data/ modinfo.json; then
+            echo "Personal-range GUID found in shipped files"
+            exit 1
+          fi
       
       - name: Create mod.io package
         run: |
