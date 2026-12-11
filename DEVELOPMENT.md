@@ -19,7 +19,7 @@ Complete technical documentation for modders and contributors who want to unders
 1) Bump `Version` in modinfo.json; update README badge + Latest Release summary.
 2) Ensure README stats/effects match `data/base/config/export/assets.xml` and localization.
 3) Update changelog in CHANGELOG.md; keep README to short highlights + link.
-4) Refresh mod.io block (summary, stats, changelog snippet, File to Upload `super-specialists-v<version>.zip`).
+4) Refresh mod.io block (summary, stats, changelog snippet, File to Upload `super-specialists-v<version>.zip`); the description HTML lives in `modio.html`.
 5) GUID check: no `2001000000-2001009999` in `data/` or `modinfo.json` (the release workflow fails on it).
 6) Package: the `v*.*.*` tag builds the folder-wrapped zip in CI; for a local build use the [Quick Command](#quick-command).
 7) git status -> commit "Release <version>" -> tag `v<version>` -> push and push tags.

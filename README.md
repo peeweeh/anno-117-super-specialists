@@ -219,52 +219,7 @@ When uploading to mod.io, use these details:
 
 **Summary:** 12 Gracchus specialists for three regions, including a workforce and a fertility specialist per region, an all-residence stat specialist, and an army master, with a one-use materials chest.
 
-**Description:**
-```html
-<p style="text-align: center;"><a href="https://ko-fi.com/mrfixit027"><img src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png" alt="Ko-fi" width="200" /></a></p>
-<p style="text-align: center;">⚠️ Found a bug? Report it on <a href="https://github.com/peeweeh/anno-117-super-specialists/issues">GitHub Issues</a> ⚠️</p>
-
-<hr />
-
-<p>12 Gracchus specialists across Latium, Albion, and Aegyptus: Scipio buffs all residences, Gaius, Lucius, and Agrippa supply each region's workforces, Marcellus streamlines and strengthens army recruitment, and Latinus, Britannicus, and Aegyptius give an island every fertility of their region. A separate one-use chest grants 100 of each Construction Material. Each specialist costs 99 Denarii.</p>
-
-<p><strong>Updating from v1.x:</strong> the roster was rebuilt, so specialist items from v1.0.4 and earlier are not preserved.</p>
-
-<h3>🎭 THE SPECIALISTS (99 Denarii each)</h3>
-
-<ul>
-<li><strong>Gracchus Tiberius</strong> - +150% production</li>
-<li><strong>Gracchus Fulvia</strong> - +450% loading speed for warehouses, granaries, trading posts, and piers</li>
-<li><strong>Gracchus Crassus</strong> - +450% production</li>
-<li><strong>Gracchus Scipio</strong> - +5 population, +15 happiness, and +10 to five residence attributes across all 14 residence types</li>
-<li><strong>Gracchus Gaius</strong> - Adds all Latium workforce tiers to nearby Latium residences</li>
-<li><strong>Gracchus Lucius</strong> - Adds all Albion workforce tiers to nearby Albion residences</li>
-<li><strong>Gracchus Agrippa</strong> - Adds all Aegyptus workforce tiers to nearby Aegyptus residences</li>
-<li><strong>Gracchus Marcellus</strong> - -75% troop recruitment cost, +300% recruitment speed, +100% troop health/morale/movement, and +100 offense/defense/armor/shields/attack speed</li>
-<li><strong>Gracchus Duilius</strong> - Ship captain for heavy Roman warships</li>
-<li><strong>Gracchus Latinus</strong> - Gives the island all 14 Latium fertilities and lodes</li>
-<li><strong>Gracchus Britannicus</strong> - Gives the island all 15 Albion fertilities and lodes</li>
-<li><strong>Gracchus Aegyptius</strong> - Gives the island all 15 Aegyptus fertilities and lodes</li>
-</ul>
-
-<p>Scipio buffs all 14 residence types; Gaius, Lucius, and Agrippa supply the workforce tiers of Latium, Albion, and Aegyptus.</p>
-<p><strong>Total Cost:</strong> 1188 Denarii (12 × 99 each)</p>
-
-<h3>✨ WHY THIS MOD ROCKS</h3>
-
-<ul>
-<li>12 Gracchus specialists across three regions, including a workforce and a fertility specialist for each</li>
-<li>One care package chest with 100 of all 13 Construction Materials</li>
-<li>Fixed +150% and +450% production tiers, plus a separate warehouse speed specialist</li>
-<li>+50t storage and doubled loading ramps on every warehouse and Granary tier</li>
-<li>Instant Access - Buy specialists from traders or use either auto-granted chest</li>
-<li>Extreme Buffs - For when "balanced" is boring</li>
-<li>Mod Compatible - Registered GUID range (1500050000-1500059999), plays nice with others</li>
-</ul>
-
-<p>Open the Legacy Chest for specialists and the Materials Care Package for building supplies.</p>
-
-```
+**Description:** paste the contents of [modio.html](modio.html)
 
 **Tags:** specialists, gameplay, balance, overpowered, late-game, traders, buffs
 
