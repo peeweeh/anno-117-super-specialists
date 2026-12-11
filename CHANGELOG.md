@@ -2,7 +2,9 @@
 
 All notable changes to this project are documented here. This project follows Semantic Versioning.
 
-## [Unreleased]
+## [2.2.0] - 2026-12-11
+- Removed the last personal-range GUIDs (`2001000097/98` and `2001000100/01`, shipped in v1.0.4); every mod-owned GUID and text ID is inside the registered range `1500050000-1500059999`, and the release workflow now fails on any personal-range GUID
+- Fixed the Aegyptus trader pools: Heron (`174416`) and Kandis (`174410`) now stock the specialists; the previously guessed pool GUIDs `153068` and `153070` matched no node
 - Consolidated the Latium, Albion, and Aegyptus workforce specialists into Gaius, covering all 14 known residence assets and workforce GUIDs
 - Retired Lucius and Agrippa from the item assets, trader pool, and Legacy Chest; the active roster is now 12 specialists with Marcellus
 - Consolidated the five regional residence-stat specialists into universal Scipio; Gaius remains the universal workforce specialist

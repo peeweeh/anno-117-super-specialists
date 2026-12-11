@@ -20,14 +20,15 @@ Complete technical documentation for modders and contributors who want to unders
 2) Ensure README stats/effects match `data/base/config/export/assets.xml` and localization.
 3) Update changelog in CHANGELOG.md; keep README to short highlights + link.
 4) Refresh mod.io block (summary, stats, changelog snippet, File to Upload `super-specialists-v<version>.zip`).
-5) Package: `zip -r super-specialists-v<version>.zip modinfo.json data/ README.md LICENSE -x "*.git*" "*.github*" "*.vscode*" "*plans/*" "*references/*" "*scripts/*" "*guids*" "*.zip"`.
-6) git status -> commit "Release <version>" -> tag `v<version>` -> push and push tags.
+5) GUID check: no `2001000000-2001009999` in `data/` or `modinfo.json` (the release workflow fails on it).
+6) Package: the `v*.*.*` tag builds the folder-wrapped zip in CI; for a local build use the [Quick Command](#quick-command).
+7) git status -> commit "Release <version>" -> tag `v<version>` -> push and push tags.
 
 ### Naming Convention
 All specialists use **lastname firstname** format (e.g., "Gracchus Tiberius") to maintain thematic consistency with Roman history.
 
 ### GUID Range
-The roster uses the assigned `1500050000-1500059999` range plus legacy IDs. Check [references/guid.md](references/guid.md) and the community registry before allocating IDs.
+Every mod-owned GUID and text ID stays inside `1500050000-1500059999`, registered to mrfixit in the [community GUID registry](https://github.com/anno-mods/GuidRanges/blob/main/117/guids.md). Never use the registry's personal-use range `2001000000-2001009999` in anything published; mod.io reviewers flag it. Check [references/guid.md](references/guid.md) before allocating IDs.
 
 ## Installation
 1. Locate your Anno 117 mods folder (typically in game installation directory)
@@ -141,7 +142,7 @@ Based on our development experience, here's how to create effective and fun spec
 
 ### 1. **Structure Requirements**
 - **Template**: Use `ItemWithBoost` for the specialist item
-- **GUID Assignment**: Use safe GUIDs (e.g., 2001000001+ for items, buffs)
+- **GUID Assignment**: Use free GUIDs from `1500050000-1500059999` (see [references/guid.md](references/guid.md))
 - **OasisId Separation**: Use **3 separate OasisIds** for:
   - Item name (Text > OasisId)
   - Item description (InfoDescription)
@@ -168,7 +169,7 @@ Based on our development experience, here's how to create effective and fun spec
 
 ### 5. **Trader Integration**
 - Roman trader pools: `43018,43021,43019,43020`
-- Aegyptus pool candidates: `153068,153070` (inferred; verify with loader and in game)
+- Aegyptus trader pools: Heron `174416`, Kandis `174410` (each trader's `OfferedItems` pool; in-game check pending)
 - Path: `/Values/RewardPool/ItemsPool`
 
 ### 6. **Testing Tips**
@@ -329,13 +330,13 @@ Feel free to fork and extend this mod! This README contains comprehensive guidan
 
 ### Working Examples in This Mod
 
-#### 1. Gracchus Tiberius - Production Master
-- **GUIDs:** 2001000001 / 2001000002 / 2001000003
-- **Effect:** +400% productivity
+#### 1. Gracchus Tiberius and Crassus - Production Masters
+- **GUIDs:** Tiberius item 1500050001, buff 1500050002; Crassus item 1500050031, buff 1500050032 (text IDs in [references/guid.md](references/guid.md))
+- **Effect:** +150% (Tiberius) or +450% (Crassus) productivity
 - **Template:** Item
 - **Scope:** ObjectsInArea (island-wide)
 - **Targets:** 38370 (All Production Buildings)
-- **Icon:** icon_3d_roman_male_002.png
+- **Icon:** icon_3d_roman_male_041.png (Tiberius), icon_3d_roman_male_006.png (Crassus)
 
 #### 2. Gracchus Gaius, Lucius, Agrippa - Regional Workforce Masters
 - **GUIDs:** Gaius item 1500050004, buff 1500050005; Lucius item 1500050120, buff 1500050121; Agrippa item 1500050122, buff 1500050123 (text IDs in [references/guid.md](references/guid.md))
@@ -345,29 +346,21 @@ Feel free to fork and extend this mod! This README contains comprehensive guidan
 - **Targets:** The region's residence assets (Latium 4, Albion 5, Aegyptus 5); together they cover all 14 once
 - **Icon:** icon_3d_roman_male_027.png
 
-#### 3. Gracchus Cornelia - Workshop Master
-- **GUIDs:** 2001000007 / 2001000008 / 2001000009
-- **Effect:** Adds peasant workforce
+#### 3. Gracchus Scipio - Residence Master
+- **GUIDs:** item 1500050010, buff 1500050011
+- **Effect:** +5 population, +15 happiness, +10 to five other attributes
 - **Template:** ItemWithBoost
 - **Scope:** Radius
-- **Targets:** 6471, 6475, 6472 (Albion workshops)
-- **Icon:** icon_3d_roman_female_001.png
+- **Targets:** All 14 residence assets (list in [references/guid.md](references/guid.md))
+- **Icon:** icon_3d_roman_male_055.png
 
-#### 4. Gracchus Scipio - Residence Master
-- **GUIDs:** 2001000010 / 2001000011 / 2001000012
-- **Effect:** +10 to 6 residence attributes
-- **Template:** ItemWithBoost
-- **Scope:** Radius
-- **Targets:** ResidenceBuilding7 (all residences)
-- **Icon:** icon_3d_roman_male_003.png
-
-#### 5. Gracchus Marcus - Warehouse Master
-- **GUIDs:** 2001000013 / 2001000014 / 2001000015
-- **Effect:** +100% warehouse loading speed
+#### 4. Gracchus Fulvia - Warehouse Master
+- **GUIDs:** item 1500050013, buff 1500050014
+- **Effect:** +450% loading speed
 - **Template:** Item
 - **Scope:** ObjectsInArea (island-wide)
-- **Targets:** 38564 (All Warehouses)
-- **Icon:** icon_3d_roman_male_004.png
+- **Targets:** 38564 (land warehouses), 160476 (Egyptian granaries), 37202 (trading posts), 31666 (piers)
+- **Icon:** icon_3d_roman_female_028.png
 
 ### Real Game Specialists Reference
 
@@ -696,7 +689,7 @@ Other conditions from real specialists:
 1. Open `/data/base/config/export/assets.xml`
 2. Find Gracchus Gaius or Gracchus Tiberius (depending on your needs)
 3. Copy entire Item + Buff sections
-4. Find/Replace all GUIDs (2001000004 → 2001000016, etc.)
+4. Find/Replace all GUIDs with your reserved block from `1500050000-1500059999`
 5. Update Name, Icon, Targets, Effect values
 6. Copy 3 text blocks from texts_english.xml
 7. Update text content

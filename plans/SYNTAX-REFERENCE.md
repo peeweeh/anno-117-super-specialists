@@ -2,6 +2,8 @@
 
 **Purpose:** Critical syntax patterns from base game specialists to avoid common errors when creating new specialists.
 
+**GUID warning:** `2001000xxx` IDs in the examples below are illustrative leftovers from early drafts. That block is the registry's personal-use range and must not be shipped; allocate new IDs only from `1500050000-1500059999` (see `references/guid.md`).
+
 ## Complete Working Example: Dorian (Base Game)
 
 ### Item Structure (ItemWithBoost Template)

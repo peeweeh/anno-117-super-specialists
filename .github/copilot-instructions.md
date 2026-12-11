@@ -9,8 +9,9 @@
 2) Sync docs to assets.xml reality: specialist stats/effects match actual ModOps and texts.
 3) Update changelog in CHANGELOG.md; keep README to short highlights + link.
 4) Refresh mod.io block (summary, stats, changelog snippet, File to Upload `super-specialists-v<version>.zip`).
-5) Package: zip modinfo.json data/ README.md LICENSE; exclude .git/ .github/ .vscode/ plans/ references/ scripts/ guids/ old zips.
-6) git status → commit "Release <version>" → tag v<version> → push + push tags.
+5) GUID check: shipped files hold no `2001000000-2001009999` (personal range); mod-owned IDs stay inside `1500050000-1500059999`.
+6) Package: zip modinfo.json data/ README.md LICENSE; exclude .git/ .github/ .vscode/ plans/ references/ scripts/ guids/ old zips.
+7) git status → commit "Release <version>" → tag v<version> → push + push tags.
 
 ## Execution Guidelines
 - Keep comments minimal and explain intent when non-obvious.

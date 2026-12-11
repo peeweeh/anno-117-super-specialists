@@ -1,7 +1,7 @@
 # Super Specialists - Anno 117: Pax Romana
 
 [![Anno 117](https://img.shields.io/badge/Anno%20117-Pax%20Romana-red)](https://www.anno-union.com/games/anno-117-pax-romana/)
-[![Version](https://img.shields.io/badge/version-2.1.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
+[![Version](https://img.shields.io/badge/version-2.2.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrfixit027)
 
@@ -118,13 +118,12 @@ Choose between the two Gracchus production specialists: +150% or +450% productiv
 
 ### Conflicts with other trader/item mods
 
-This mod merges into the Roman trader `RewardPool`/`ItemsPool` assets (GUIDs
-`43018,43021,43019,43020`) and tests inferred Aegyptus reward-pool candidates (`153068,153070`). The
-Port of Naukratis building (`153121`) has no matching pool node in the loader log. Item-slot unlocks
-also target Epistrategos Heron and Kandis of Kashta (`153067,153069`); confirm the candidate pool targets
-with a fresh loader log and in-game check. Mods that **replace** (rather than merge/add to)
-those same pools - such as "All Items at Traders"-style mods - can overwrite this mod's entries depending
-on load order, causing some or all specialists to not appear at traders.
+This mod merges into the `RewardPool`/`ItemsPool` assets of the Roman traders (GUIDs
+`43018,43021,43019,43020`) and of the Aegyptus traders Epistrategos Heron and Kandis of Kashta
+(`174416,174410`). Item-slot unlocks target the same two traders (`153067,153069`). The Aegyptus pools
+use the same structure as the Roman ones; in-game confirmation is pending. Mods that **replace**
+(rather than merge/add to) those same pools - such as "All Items at Traders"-style mods - can overwrite
+this mod's entries depending on load order, causing some or all specialists to not appear at traders.
 
 **Workarounds:**
 - Check `mod-loader.log` for merge order/conflicts on the affected GUIDs.
@@ -169,16 +168,10 @@ anno-117-super-specialists/
 
 ### Building for Release
 
-See [DEVELOPMENT.md](DEVELOPMENT.md#modio-packaging) for complete packaging instructions.
+Pushing a `v<version>` tag builds the folder-wrapped zip in CI; see [DEVELOPMENT.md](DEVELOPMENT.md#modio-packaging) for a local build.
 
-```bash
-# Quick package command (auto-detects version from modinfo.json)
-zip -r super-specialists-v$(jq -r '.Version' modinfo.json).zip \
-  modinfo.json data/ README.md LICENSE \
-  -x "*.git*" "*.github*" "*.vscode*" "*plans/*" "*references/*" "*scripts/*" "*guids*" "*.zip"
-```
 ### Assigned GUIDs
-See [references/guid.md](references/guid.md) for all assigned and base-game target GUIDs.
+All mod-owned GUIDs and text IDs live in `1500050000-1500059999`, registered to mrfixit in the [community GUID registry](https://github.com/anno-mods/GuidRanges/blob/main/117/guids.md). See [references/guid.md](references/guid.md) for all assigned and base-game target GUIDs.
 
 ### Versioning
 
@@ -196,7 +189,7 @@ Before releasing:
 5. Upload to mod.io and GitHub
 
 ## 📝 Changelog
-- Latest: **2.1.0 (2026-11-09)** – Added a second auto-granted chest with 100 of every Construction Material.
+- Latest: **2.2.0 (2026-12-11)** – Removed the last personal-range GUIDs, fixed the Aegyptus trader pools, and added regional workforce, fertility, army, and warehouse specialists with +50t storage and doubled ramps.
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
 ## 📜 License
@@ -235,6 +228,8 @@ When uploading to mod.io, use these details:
 
 <p>12 Gracchus specialists across Latium, Albion, and Aegyptus: Scipio buffs all residences, Gaius, Lucius, and Agrippa supply each region's workforces, Marcellus streamlines and strengthens army recruitment, and Latinus, Britannicus, and Aegyptius give an island every fertility of their region. A separate one-use chest grants 100 of each Construction Material. Each specialist costs 99 Denarii.</p>
 
+<p><strong>Updating from v1.x:</strong> the roster was rebuilt, so specialist items from v1.0.4 and earlier are not preserved.</p>
+
 <h3>🎭 THE SPECIALISTS (99 Denarii each)</h3>
 
 <ul>
@@ -264,7 +259,7 @@ When uploading to mod.io, use these details:
 <li>+50t storage and doubled loading ramps on every warehouse and Granary tier</li>
 <li>Instant Access - Buy specialists from traders or use either auto-granted chest</li>
 <li>Extreme Buffs - For when "balanced" is boring</li>
-<li>Mod Compatible - Safe GUID range, plays nice with others</li>
+<li>Mod Compatible - Registered GUID range (1500050000-1500059999), plays nice with others</li>
 </ul>
 
 <p>Open the Legacy Chest for specialists and the Materials Care Package for building supplies.</p>
@@ -275,20 +270,18 @@ When uploading to mod.io, use these details:
 
 **Maturity Rating:** Everyone
 
-**File to Upload:** `super-specialists-v2.1.0.zip` (from GitHub Releases)
+**File to Upload:** `super-specialists-v2.2.0.zip` (from GitHub Releases)
 
 **Changelog:**
 ```
-## [2.1.0] - 2026-11-09
-- Added a separate one-use Materials Care Package chest with 100 of each of the 13 Construction Materials
-- Added a distinct auto-grant trigger so existing saves receive the new chest
-
-## [2.0.0] - 2026-11-09
-- Rebuilt the roster as 13 Gracchus specialists: two home tiers and one industry item per region, three production/warehouse tiers, and Duilius
-- Every specialist costs 99 Denarii
-- Removed the intensity option; production tiers are fixed at +100%, +250%, and +450%, each with +150% loading speed
-- Added Aegyptus farms and regional vendor stock; updated the Legacy Chest roster
-- Breaking roster change; old specialist assets are not preserved
+## [2.2.0] - 2026-12-11
+- Every GUID and text ID is now inside the registered range 1500050000-1500059999; the last personal-range GUIDs from v1.0.4 are gone
+- 12 Gracchus specialists at 99 Denarii each replace the old roster (breaking: old specialist items are not preserved)
+- New regional workforce specialists (Gaius, Lucius, Agrippa), regional fertility specialists (Latinus, Britannicus, Aegyptius), and an army specialist (Marcellus)
+- Production is +150% (Tiberius) or +450% (Crassus); Fulvia is the warehouse specialist with +450% loading speed for warehouses, granaries, trading posts, and piers
+- Always on: +50t storage and doubled loading ramps on every warehouse and Granary tier
+- One-use Materials Care Package chest with 100 of each of the 13 Construction Materials
+- Aegyptus traders Heron and Kandis now stock the specialists
 ```
 
 ---

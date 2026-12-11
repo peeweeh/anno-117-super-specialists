@@ -2,6 +2,8 @@
 
 This is the canonical index for this mod's GUIDs and the base-game GUIDs its ModOps target. Keep the XML comments beside each item/buff definition and target aligned with this catalog. `Site-listed` means the Anno 117 Tools index names the asset; it does not prove that a ModOp path still exists in the installed game build.
 
+Mod-owned GUIDs and text IDs must stay inside `1500050000-1500059999` (registered to mrfixit in the community registry). The personal-use range `2001000000-2001009999` is not allowed in published files; the retired `2001000097/98` and `2001000100/01` below shipped in v1.0.4 and were removed.
+
 ## Aegyptus Farms and Agriculture
 
 | Building | Aegyptus GUID | Kind | Fertility / module note | Evidence status |
@@ -75,7 +77,7 @@ The Aegyptus workforce names remain provisional pending extracted game-data conf
 | All Aegyptus Province Residences | 152041 | Catalog group from the site; verify before using as a ModOp target |
 | Add-next-sibling base asset | 41350 | Base asset anchor used to create mod-owned assets |
 | Roman trader reward pools | 43018, 43021, 43019, 43020 | Specialist trader integration |
-| Aegyptus reward-pool candidates | 153068, 153070 | Inferred candidates for Heron and Kandis stock; loader and in-game confirmation pending |
+| Aegyptus trader reward pools | 174416 (Heron), 174410 (Kandis) | Each trader's `OfferedItems` pool in the game data; specialist trader integration; in-game confirmation pending |
 | Trader item-slot assets | 32777, 27124, 32778, 27079, 153067, 153069 | Specialist vendor slot ModOp |
 | Gracchi Legacy Chest | 1500050050 | Mod-owned; grants the specialist roster and starter goods |
 | Gracchi Legacy Chest text | 1500059936 | Mod-owned chest label LineId/OasisId |
@@ -92,7 +94,7 @@ Aegyptus river-post assets in the Trading Posts group:
 | Improved River Post | 150642 |
 | Grand River Post | 150645 |
 
-Anno 117 Tools lists Port of Naukratis as building GUID `153121`, Epistrategos Heron as seller GUID `153067`, and Kandis of Kashta as seller GUID `153069`. The loader rejected `153121` for `RewardPool/ItemsPool`; the mod now tests inferred candidate pool GUIDs `153068` and `153070`. Confirm these candidates with a fresh loader log and in-game stock check.
+Epistrategos Heron is seller GUID `153067` and Kandis of Kashta is seller GUID `153069`; their `OfferedItems` reward pools are `174416` and `174410`. The earlier guesses `153068` (another Aegyptus trader participant), `153070` (the Thresher character), and the Port of Naukratis building `153121` hold no `RewardPool/ItemsPool` node and are not targeted. Confirm Aegyptus stock in game.
 
 Construction Material goods granted by the Materials Care Package, 100 each: Timber `2174`, Tiles `2176`, Concrete `2178`, Marble `2179`, Mosaics `2152`, Rope `2171`, Sails `2172`, Weapons `2173`, Armour `13810`, Wattle & Daub `2169`, Granite `31709`, Mud Bricks `151704`, and Limestone Bricks `151705`. The Legacy Chest's existing starter kit remains at 75 each of Timber, Tiles, Concrete, Marble, Mosaics, Wattle & Daub, and Granite.
 
