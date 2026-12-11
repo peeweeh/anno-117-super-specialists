@@ -1,11 +1,13 @@
 {
   "Anno": 8,
   "ModID": "super-specialists-mod",
-  "Version": "2.1.0",
-  "Difficulty": "unchanged",
+  "Version": "2.2.0",
+  "CreatorName": "mrfixit",
+  "CreatorContact": "https://github.com/peeweeh/anno-117-super-specialists",
+  "Difficulty": "cheat",
   "GameSetup": {
     "RequiresNewGame": false,
-    "SafeToRemove": true
+    "SafeToRemove": false
   },
   "ModName": {
     "English": "Super Specialists"
