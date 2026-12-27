@@ -806,7 +806,7 @@
     </Values>
   </Asset>
 
-  <!-- Pax Amicitia research improves positive diplomatic action tendencies for all factions. -->
+  <!-- Pax Amicitia research improves positive diplomatic action tendencies (GUID 82426 only; the 82427 variant is untouched). -->
   <ModOp Merge="@82426/DiplomacyImpactTendency/TendencyValues">
     <MakePeace><Value>200</Value></MakePeace>
     <RequestAllianceTreaty><Value>500</Value></RequestAllianceTreaty>
