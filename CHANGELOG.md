@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here. This project follows Semantic Versioning.
 
+## [Unreleased]
+- Duilius: now works on any ship, with +40 archer, ballista and catapult offense, +900% hull, +200% self-repair, +1000% weapon range, +100 accuracy and no workforce upkeep; replaces +300 attack speed
+- Boosted the positive diplomacy tendencies granted by Pax Amicitia research for all factions; war and feud penalties remain unchanged
+- Fixed blank specialist portraits at 4K: icons are now also shipped under `data/ui/4k`
+
+## [2.2.1] - 2026-12-26
+- Replaced the base-game face icons with 12 original transparent PNG portraits; item and buff icons now use the mod's bundled assets
+- Reduced Crassus production from +450% to +350%
+- Raised level-1 warehouse and Granary loading slots to 6 from day one; upgrades have 8 and 12
+
 ## [2.2.0] - 2026-12-11
 - Removed the last personal-range GUIDs (`2001000097/98` and `2001000100/01`, shipped in v1.0.4); every mod-owned GUID and text ID is inside the registered range `1500050000-1500059999`, and the release workflow now fails on any personal-range GUID
 - Fixed the Aegyptus trader pools: Heron (`174416`) and Kandis (`174410`) now stock the specialists; the previously guessed pool GUIDs `153068` and `153070` matched no node

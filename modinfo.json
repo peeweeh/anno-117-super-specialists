@@ -1,7 +1,7 @@
 {
   "Anno": 8,
   "ModID": "super-specialists-mod",
-  "Version": "2.2.0",
+  "Version": "2.2.1",
   "CreatorName": "mrfixit",
   "CreatorContact": "https://github.com/peeweeh/anno-117-super-specialists",
   "Difficulty": "cheat",
@@ -13,7 +13,7 @@
     "English": "Super Specialists"
   },
   "Description": {
-    "English": "Adds 12 Gracchus specialists, +50t storage and doubled loading ramps for the Granary and all warehouse tiers, and two auto-granted chests. Scipio boosts all residences, Gaius, Lucius, and Agrippa supply each region's workforces, Marcellus upgrades army recruitment and strength, Fulvia speeds up warehouses and trading posts, and Latinus, Britannicus, and Aegyptius give an island every fertility of their region."
+    "English": "Adds 12 Gracchus specialists with custom portraits, +50t storage and doubled loading ramps for the Granary and all warehouse tiers, and two auto-granted chests. Pax Amicitia research greatly improves positive diplomacy actions with every faction. Scipio boosts all residences, Gaius, Lucius, and Agrippa supply each region's workforces, Marcellus upgrades army recruitment and strength, Fulvia speeds up warehouses and trading posts, and Latinus, Britannicus, and Aegyptius give an island every fertility of their region."
   },
   "Category": {
     "English": "Gameplay"

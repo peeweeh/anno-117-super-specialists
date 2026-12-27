@@ -19,7 +19,7 @@
         <Standard>
           <GUID>1500050001</GUID>
           <Name>Gracchus Tiberius</Name>
-          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_041.png</IconFilename>
+          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_tiberius.png</IconFilename>
           <InfoDescription>1500050002</InfoDescription>
         </Standard>
         <Text>
@@ -37,7 +37,7 @@
   <ModOp Type="addNextSibling" GUID="41350">
     <Asset>
       <Template>BuildingBuff</Template>
-      <Values><Standard><GUID>1500050002</GUID><Name>Gracchus Tiberius Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_041.png</IconFilename></Standard>
+      <Values><Standard><GUID>1500050002</GUID><Name>Gracchus Tiberius Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_tiberius.png</IconFilename></Standard>
         
         <Buff><SourceCategory>Item</SourceCategory></Buff>
         <Text><OasisId>1500059901</OasisId></Text>
@@ -52,7 +52,7 @@
     <Asset>
       <Template>ItemWithBoost</Template>
       <Values>
-        <Standard><GUID>1500050004</GUID><Name>Gracchus Gaius</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_027.png</IconFilename><InfoDescription>1500050005</InfoDescription></Standard>
+        <Standard><GUID>1500050004</GUID><Name>Gracchus Gaius</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_gaius.png</IconFilename><InfoDescription>1500050005</InfoDescription></Standard>
         <Text><LocaText><English><Text>Specialist</Text><Status>Exported</Status><ExportCount>1</ExportCount></English></LocaText><OasisId>1500059902</OasisId></Text>
         <Effect><EffectScope>Radius</EffectScope><Buffs><Item><GUID>1500050005</GUID></Item></Buffs><Targets><!-- Latium residences 3087, 3141, 3142, 3145 --><Item><GUID>3087</GUID></Item><Item><GUID>3141</GUID></Item><Item><GUID>3142</GUID></Item><Item><GUID>3145</GUID></Item></Targets></Effect>
         <Item><MaxStackSize>20</MaxStackSize><Rarity>Legendary</Rarity><ItemType>Specialist</ItemType><Allocation>GuildHouse</Allocation><TradePrice>99</TradePrice><TradePriceOnlineCurrency>99</TradePriceOnlineCurrency><Niche>Civic</Niche></Item>
@@ -66,7 +66,7 @@
   <ModOp Type="addNextSibling" GUID="41350">
     <Asset>
       <Template>BuildingBuff</Template>
-      <Values><Standard><GUID>1500050005</GUID><Name>Gracchus Gaius Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_027.png</IconFilename></Standard>
+      <Values><Standard><GUID>1500050005</GUID><Name>Gracchus Gaius Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_gaius.png</IconFilename></Standard>
         
         <Buff><SourceCategory>Item</SourceCategory></Buff>
         <Text><OasisId>1500059903</OasisId></Text>
@@ -81,7 +81,7 @@
     <Asset>
       <Template>ItemWithBoost</Template>
       <Values>
-        <Standard><GUID>1500050120</GUID><Name>Gracchus Lucius</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_033.png</IconFilename><InfoDescription>1500050121</InfoDescription></Standard>
+        <Standard><GUID>1500050120</GUID><Name>Gracchus Lucius</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_lucius.png</IconFilename><InfoDescription>1500050121</InfoDescription></Standard>
         <Text><LocaText><English><Text>Specialist</Text><Status>Exported</Status><ExportCount>1</ExportCount></English></LocaText><OasisId>1500059959</OasisId></Text>
         <Effect><EffectScope>Radius</EffectScope><Buffs><Item><GUID>1500050121</GUID></Item></Buffs><Targets><!-- Albion residences 6414, 6471, 6472, 6475, 6514 --><Item><GUID>6414</GUID></Item><Item><GUID>6471</GUID></Item><Item><GUID>6472</GUID></Item><Item><GUID>6475</GUID></Item><Item><GUID>6514</GUID></Item></Targets></Effect>
         <Item><MaxStackSize>20</MaxStackSize><Rarity>Legendary</Rarity><ItemType>Specialist</ItemType><Allocation>GuildHouse</Allocation><TradePrice>99</TradePrice><TradePriceOnlineCurrency>99</TradePriceOnlineCurrency><Niche>Civic</Niche></Item>
@@ -96,7 +96,7 @@
     <Asset>
       <Template>BuildingBuff</Template>
       <Values>
-        <Standard><GUID>1500050121</GUID><Name>Gracchus Lucius Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_033.png</IconFilename></Standard>
+        <Standard><GUID>1500050121</GUID><Name>Gracchus Lucius Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_lucius.png</IconFilename></Standard>
         <Buff><SourceCategory>Item</SourceCategory></Buff>
         <Text><OasisId>1500059960</OasisId></Text>
         <BuildingUpgrade><AdditionalWorkforces><!-- Albion: 2192, 2196-2199 --><Item><WorkforceGUID>2192</WorkforceGUID></Item><Item><WorkforceGUID>2196</WorkforceGUID></Item><Item><WorkforceGUID>2197</WorkforceGUID></Item><Item><WorkforceGUID>2198</WorkforceGUID></Item><Item><WorkforceGUID>2199</WorkforceGUID></Item></AdditionalWorkforces></BuildingUpgrade>
@@ -109,7 +109,7 @@
     <Asset>
       <Template>ItemWithBoost</Template>
       <Values>
-        <Standard><GUID>1500050122</GUID><Name>Gracchus Agrippa</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_90.png</IconFilename><InfoDescription>1500050123</InfoDescription></Standard>
+        <Standard><GUID>1500050122</GUID><Name>Gracchus Agrippa</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_agrippa.png</IconFilename><InfoDescription>1500050123</InfoDescription></Standard>
         <Text><LocaText><English><Text>Specialist</Text><Status>Exported</Status><ExportCount>1</ExportCount></English></LocaText><OasisId>1500059961</OasisId></Text>
         <Effect><EffectScope>Radius</EffectScope><Buffs><Item><GUID>1500050123</GUID></Item></Buffs><Targets><!-- Aegyptus residences 149684, 150584, 150585, 150586, 150587 --><Item><GUID>149684</GUID></Item><Item><GUID>150584</GUID></Item><Item><GUID>150585</GUID></Item><Item><GUID>150586</GUID></Item><Item><GUID>150587</GUID></Item></Targets></Effect>
         <Item><MaxStackSize>20</MaxStackSize><Rarity>Legendary</Rarity><ItemType>Specialist</ItemType><Allocation>GuildHouse</Allocation><TradePrice>99</TradePrice><TradePriceOnlineCurrency>99</TradePriceOnlineCurrency><Niche>Civic</Niche></Item>
@@ -124,7 +124,7 @@
     <Asset>
       <Template>BuildingBuff</Template>
       <Values>
-        <Standard><GUID>1500050123</GUID><Name>Gracchus Agrippa Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_90.png</IconFilename></Standard>
+        <Standard><GUID>1500050123</GUID><Name>Gracchus Agrippa Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_agrippa.png</IconFilename></Standard>
         <Buff><SourceCategory>Item</SourceCategory></Buff>
         <Text><OasisId>1500059962</OasisId></Text>
         <BuildingUpgrade><AdditionalWorkforces><!-- Aegyptus: 149685, 150543-150546 --><Item><WorkforceGUID>149685</WorkforceGUID></Item><Item><WorkforceGUID>150543</WorkforceGUID></Item><Item><WorkforceGUID>150544</WorkforceGUID></Item><Item><WorkforceGUID>150545</WorkforceGUID></Item><Item><WorkforceGUID>150546</WorkforceGUID></Item></AdditionalWorkforces></BuildingUpgrade>
@@ -142,7 +142,7 @@
         <Standard>
           <GUID>1500050010</GUID>
           <Name>Gracchus Scipio</Name>
-          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_055.png</IconFilename>
+          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_scipio.png</IconFilename>
           <InfoDescription>1500050011</InfoDescription>
         </Standard>
         <Text>
@@ -177,7 +177,7 @@
   <ModOp Type="addNextSibling" GUID="41350">
     <Asset>
       <Template>BuildingBuff</Template>
-      <Values><Standard><GUID>1500050011</GUID><Name>Gracchus Scipio Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_055.png</IconFilename></Standard>
+      <Values><Standard><GUID>1500050011</GUID><Name>Gracchus Scipio Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_scipio.png</IconFilename></Standard>
         
         <Buff>
           <SourceCategory>Item</SourceCategory>
@@ -202,7 +202,7 @@
         <Standard>
           <GUID>1500050013</GUID>
           <Name>Gracchus Fulvia</Name>
-          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_female/icon_3d_roman_female_028.png</IconFilename>
+          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_fulvia.png</IconFilename>
           <InfoDescription>1500050014</InfoDescription>
         </Standard>
         <Text>
@@ -236,7 +236,7 @@
   <ModOp Type="addNextSibling" GUID="41350">
     <Asset>
       <Template>BuildingBuff</Template>
-      <Values><Standard><GUID>1500050014</GUID><Name>Gracchus Fulvia Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_female/icon_3d_roman_female_028.png</IconFilename></Standard>
+      <Values><Standard><GUID>1500050014</GUID><Name>Gracchus Fulvia Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_fulvia.png</IconFilename></Standard>
         
         <Text>
           <OasisId>1500059909</OasisId>
@@ -247,7 +247,7 @@
   </ModOp>
 
   <!-- ================================================================
-      GRACCHUS DUILIUS - Ship Captain (Item/Buff 1500050016/1500050017; text IDs: name 1500059910, description 1500050017, buff label 1500059911; heavy warship targets 37224, 37223, 5473, 39570, 39571, 39573)
+      GRACCHUS DUILIUS - Ship Captain (Item/Buff 1500050016/1500050017; text IDs: name 1500059910, description 1500050017, buff label 1500059911; all ships via asset pool 38995)
        ================================================================ -->
 
   <!-- Gracchus Duilius Item -->
@@ -258,7 +258,7 @@
         <Standard>
           <GUID>1500050016</GUID>
           <Name>Gracchus Duilius</Name>
-          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_020.png</IconFilename>
+          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_duilius.png</IconFilename>
           <InfoDescription>1500050017</InfoDescription>
         </Standard>
         <Effect>
@@ -268,23 +268,9 @@
             </Item>
           </Buffs>
           <Targets>
+            <!-- Vanilla "Asset Pool All Ships" -->
             <Item>
-              <GUID>37224</GUID>
-            </Item>
-            <Item>
-              <GUID>37223</GUID>
-            </Item>
-            <Item>
-              <GUID>5473</GUID>
-            </Item>
-            <Item>
-              <GUID>39570</GUID>
-            </Item>
-            <Item>
-              <GUID>39571</GUID>
-            </Item>
-            <Item>
-              <GUID>39573</GUID>
+              <GUID>38995</GUID>
             </Item>
           </Targets>
           <HideInGovernorsBar>1</HideInGovernorsBar>
@@ -325,7 +311,7 @@
         <Standard>
           <GUID>1500050017</GUID>
           <Name>Gracchus Duilius Buff</Name>
-          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_020.png</IconFilename>
+          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_duilius.png</IconFilename>
         </Standard>
         <Buff>
           <SourceCategory>Item</SourceCategory>
@@ -335,9 +321,13 @@
         </Text>
         <HealthUpgrade>
           <BaseHealthUpgrade>
-            <Value>5000</Value>
-            <Percental>0</Percental>
+            <Value>900</Value>
+            <Percental>1</Percental>
           </BaseHealthUpgrade>
+          <SelfHealUpgrade>
+            <Value>200</Value>
+            <Percental>1</Percental>
+          </SelfHealUpgrade>
         </HealthUpgrade>
         <MovementUpgrade>
           <BuffBaseSpeedUpgrade>
@@ -350,6 +340,7 @@
             <Value>-75</Value>
             <Percental>1</Percental>
           </MaintenanceFactorUpgrade>
+          <WorkforceMaintenanceFactorUpgrade><Value>-100</Value><Percental>1</Percental></WorkforceMaintenanceFactorUpgrade>
         </MaintenanceUpgrade>
         <ItemContainerUpgrade>
           <AdditionalSlots>9</AdditionalSlots>
@@ -359,26 +350,16 @@
             <Value>100</Value>
             <Percental>0</Percental>
           </DiscoveryRadiusUpgrade>
-          <AttackSpeedArcherModulePercentualUpgrade>
-            <Value>300</Value>
-            <Percental>0</Percental>
-          </AttackSpeedArcherModulePercentualUpgrade>
-          <AttackSpeedCatapultModulePercentualUpgrade>
-            <Value>300</Value>
-            <Percental>0</Percental>
-          </AttackSpeedCatapultModulePercentualUpgrade>
-          <AttackSpeedBallistaModulePercentualUpgrade>
-            <Value>300</Value>
-            <Percental>0</Percental>
-          </AttackSpeedBallistaModulePercentualUpgrade>
-          <AttackSpeedTorchPercentualUpgrade>
-            <Value>300</Value>
-            <Percental>0</Percental>
-          </AttackSpeedTorchPercentualUpgrade>
-          <AttackSpeedRangedPercentualUpgrade>
-            <Value>300</Value>
-            <Percental>0</Percental>
-          </AttackSpeedRangedPercentualUpgrade>
+          <OffenseArcherModuleRangedUpgrade><Value>40</Value><Percental>0</Percental></OffenseArcherModuleRangedUpgrade>
+          <OffenseBallistaModuleRangedUpgrade><Value>40</Value><Percental>0</Percental></OffenseBallistaModuleRangedUpgrade>
+          <OffenseCatapultModuleRangedUpgrade><Value>40</Value><Percental>0</Percental></OffenseCatapultModuleRangedUpgrade>
+          <DistanceAttackRangeArcherModulePercentualUpgrade><Value>1000</Value><Percental>0</Percental></DistanceAttackRangeArcherModulePercentualUpgrade>
+          <DistanceAttackRangeBallistaModulePercentualUpgrade><Value>1000</Value><Percental>0</Percental></DistanceAttackRangeBallistaModulePercentualUpgrade>
+          <DistanceAttackRangeCatapultModulePercentualUpgrade><Value>1000</Value><Percental>0</Percental></DistanceAttackRangeCatapultModulePercentualUpgrade>
+          <!-- "Upgrage" is the game's own spelling. Accuracy keeps long-range shots on target. -->
+          <AccuracyArcherModuleUpgrade><Value>100</Value><Percental>0</Percental></AccuracyArcherModuleUpgrade>
+          <AccuracyBallistaModuleUpgrage><Value>100</Value><Percental>0</Percental></AccuracyBallistaModuleUpgrage>
+          <AccuracyCatapultModuleUpgrage><Value>100</Value><Percental>0</Percental></AccuracyCatapultModuleUpgrage>
         </UnitUpgrade>
       </Values>
     </Asset>
@@ -395,7 +376,7 @@
 
 
   <!-- ================================================================
-      GRACCHUS CRASSUS - Production 450% (Item/Buff 1500050031/1500050032; text IDs: name 1500059924, description 1500050032, buff label 1500059925; target 38370)
+      GRACCHUS CRASSUS - Production 350% (Item/Buff 1500050031/1500050032; text IDs: name 1500059924, description 1500050032, buff label 1500059925; target 38370)
        ================================================================ -->
 
   <!-- Gracchus Crassus Item -->
@@ -406,7 +387,7 @@
         <Standard>
           <GUID>1500050031</GUID>
           <Name>Gracchus Crassus</Name>
-          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_006.png</IconFilename>
+          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_crassus.png</IconFilename>
           <InfoDescription>1500050032</InfoDescription>
         </Standard>
         <Text>
@@ -441,7 +422,7 @@
   <ModOp Type="addNextSibling" GUID="41350">
     <Asset>
       <Template>BuildingBuff</Template>
-      <Values><Standard><GUID>1500050032</GUID><Name>Gracchus Crassus Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_006.png</IconFilename></Standard>
+      <Values><Standard><GUID>1500050032</GUID><Name>Gracchus Crassus Buff</Name><IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_crassus.png</IconFilename></Standard>
         
         <Buff>
           <SourceCategory>Item</SourceCategory>
@@ -450,7 +431,7 @@
           <OasisId>1500059925</OasisId>
         </Text>
         
-      <FactoryUpgrade><ProductivityUpgrade><Value>450</Value><Percental>1</Percental></ProductivityUpgrade></FactoryUpgrade></Values>
+      <FactoryUpgrade><ProductivityUpgrade><Value>350</Value><Percental>1</Percental></ProductivityUpgrade></FactoryUpgrade></Values>
     </Asset>
   </ModOp>
 
@@ -494,9 +475,9 @@
     <WarehouseStorage><StorageMax>150</StorageMax></WarehouseStorage>
   </ModOp>
 
-  <!-- Ramps: double the parallel loading slots of every warehouse and granary tier. Level 1 inherits 2 from the template, level 2 has 4 and level 3 has 6, so the gain scales with level (+2, +4, +6). -->
+  <!-- Give level 1 warehouses and Granaries 6 loading slots from the start; upgraded tiers get 8 and 12. -->
   <ModOp Type="merge" GUID="3310,7055,149842,182646,152969" Path="/Values/LogisticNode/QueueConfiguration">
-    <ProcessingQueueParallelCount>4</ProcessingQueueParallelCount>
+    <ProcessingQueueParallelCount>6</ProcessingQueueParallelCount>
   </ModOp>
   <ModOp Type="merge" GUID="3311,7056,149848,182647,153059" Path="/Values/LogisticNode/QueueConfiguration">
     <ProcessingQueueParallelCount>8</ProcessingQueueParallelCount>
@@ -513,7 +494,7 @@
         <Standard>
           <GUID>1500050055</GUID>
           <Name>Gracchus Marcellus</Name>
-          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_027.png</IconFilename>
+          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_marcellus.png</IconFilename>
           <InfoDescription>1500050056</InfoDescription>
         </Standard>
         <Text>
@@ -535,7 +516,7 @@
         <Standard>
           <GUID>1500050056</GUID>
           <Name>Gracchus Marcellus Buff</Name>
-          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_027.png</IconFilename>
+          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_marcellus.png</IconFilename>
         </Standard>
         <Buff><SourceCategory>Item</SourceCategory></Buff>
         <Text><OasisId>1500059933</OasisId></Text>
@@ -824,5 +805,16 @@
       </TriggerSetup>
     </Values>
   </Asset>
+
+  <!-- Pax Amicitia research improves positive diplomatic action tendencies for all factions. -->
+  <ModOp Merge="@82426/DiplomacyImpactTendency/TendencyValues">
+    <MakePeace><Value>200</Value></MakePeace>
+    <RequestAllianceTreaty><Value>500</Value></RequestAllianceTreaty>
+    <Subjugate><Value>700</Value></Subjugate>
+    <RequestDefensiveTreaty><Value>150</Value></RequestDefensiveTreaty>
+    <RequestNonAggressionTreaty><Value>200</Value></RequestNonAggressionTreaty>
+    <RequestTradeTreaty><Value>200</Value></RequestTradeTreaty>
+  </ModOp>
+
 </ModOps>
 

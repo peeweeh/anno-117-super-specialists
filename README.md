@@ -1,7 +1,7 @@
 # Super Specialists - Anno 117: Pax Romana
 
 [![Anno 117](https://img.shields.io/badge/Anno%20117-Pax%20Romana-red)](https://www.anno-union.com/games/anno-117-pax-romana/)
-[![Version](https://img.shields.io/badge/version-2.2.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
+[![Version](https://img.shields.io/badge/version-2.2.1-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrfixit027)
 
@@ -19,14 +19,16 @@ Overpowered specialists for Anno 117: Pax Romana, all bearing the Gracchus name.
 ## ✨ Features
 
 - **12 Gracchus Specialists** - One all-residence stat specialist, a residence workforce specialist for each region, two production tiers, a warehouse specialist, an army master, a ship captain, and a fertility specialist for each region
+- **Custom Portraits** - 12 original transparent PNG portraits, bundled with the mod and used by specialist items and buffs
 - **99 Denarii Each** - Purchasable from traders or granted by the
   **Gracchi Legacy Chest** (auto-granted at game start)
 - **Materials Care Package** - One-use chest with 100 of each of the 13 Construction Materials
 - **Warehouse Storage** - Adds 50t to each normal warehouse tier and every Granary tier, including upgrades and the embankment tiers
-- **Warehouse Ramps** - Doubles the parallel loading slots of every warehouse and Granary tier (level 1: 2 to 4, level 2: 4 to 8, level 3: 6 to 12), so the gain grows with the level
+- **Warehouse Ramps** - Starter warehouses and Granaries have 6 parallel loading slots from day one; level 2 has 8 and level 3 has 12
 - **Regional Fertility** - Latinus, Britannicus, and Aegyptus give the island they are equipped on every fertility and lode of Latium, Albion, or Aegyptus
 - **Extreme Buffs** - Designed for late-game empire domination
-- **Two Production Tiers** - +150% or +450% productivity
+- **Diplomacy Research** - Pax Amicitia greatly improves positive diplomacy actions with every faction; war and feud penalties are unchanged
+- **Two Production Tiers** - +150% or +350% productivity
 - **Warehouse Speed** - Fulvia adds +450% loading speed to warehouses, granaries, trading posts, and piers
 - **Breaking Update** - The roster changes are not backward compatible with old specialist items
 - **GUID Tracked** - Mod-owned and target GUIDs are indexed in `references/guid.md`
@@ -55,13 +57,13 @@ All specialists follow the **lastname firstname** naming convention (e.g., "Grac
 |------|-------------|--------------|
 | **Gracchus Tiberius** | Production tier 1 | +150% productivity |
 | **Gracchus Fulvia** | Warehouse speed | +450% loading speed for warehouses, granaries, trading posts, and piers |
-| **Gracchus Crassus** | Production tier 2 | +450% productivity |
+| **Gracchus Crassus** | Production tier 2 | +350% productivity |
 | **Gracchus Scipio** | All residences | +5 population, +15 happiness, +10 health, fire safety, knowledge, belief, and prestige |
 | **Gracchus Gaius** | Latium workforce | Supplies all Latium workforce tiers to Latium residences within radius |
 | **Gracchus Lucius** | Albion workforce | Supplies all Albion workforce tiers to Albion residences within radius |
 | **Gracchus Agrippa** | Aegyptus workforce | Supplies all Aegyptus workforce tiers to Aegyptus residences within radius |
 | **Gracchus Marcellus** | Army recruitment | -75% recruitment cost, +300% recruitment speed; +100% troop health, morale, and movement; +100 offense, defense, armor, shields, and attack speed |
-| **Gracchus Duilius** | Ships | +300% speed and attack speed, +5000 hull, +9 cargo, +100 discovery, -75% maintenance |
+| **Gracchus Duilius** | Ships | Any ship: +40 archer, ballista and catapult offense, +200% self-repair, +1000% weapon range, +100 accuracy, +300% speed, +900% hull, +9 cargo, +100 discovery, -75% maintenance, -100% workforce upkeep |
 | **Gracchus Latinus** | Latium fertility | Gives the island all 14 Latium fertilities and lodes at 100% |
 | **Gracchus Britannicus** | Albion fertility | Gives the island all 15 Albion fertilities and lodes at 100% |
 | **Gracchus Aegyptius** | Aegyptus fertility | Gives the island all 15 Aegyptus fertilities and lodes at 100% |
@@ -112,7 +114,7 @@ Marble, Mosaics, Rope, Sails, Weapons, Armour, Wattle & Daub, Granite, Mud Brick
 
 ### Production and Warehouse Specialists
 
-Choose between the two Gracchus production specialists: +150% or +450% productivity. Warehouse effects are separate: Fulvia adds +450% loading speed to warehouses, granaries, trading posts, and piers. Storage (+50t) and ramps (doubled parallel loading slots) are always on for every warehouse and Granary tier, because specialists cannot change them. The values are fixed, with no global power toggle.
+Choose between the two Gracchus production specialists: +150% or +350% productivity. Warehouse effects are separate: Fulvia adds +450% loading speed to warehouses, granaries, trading posts, and piers. Storage (+50t) and loading slots (6 on level 1, 8 on level 2, 12 on level 3) are always on for every warehouse and Granary tier, because specialists cannot change them. The values are fixed, with no global power toggle.
 
 ## ⚠️ Compatibility
 
@@ -189,7 +191,7 @@ Before releasing:
 5. Upload to mod.io and GitHub
 
 ## 📝 Changelog
-- Latest: **2.2.0 (2026-12-11)** – Removed the last personal-range GUIDs, fixed the Aegyptus trader pools, and added regional workforce, fertility, army, and warehouse specialists with +50t storage and doubled ramps.
+- Latest: **2.2.1 (2026-12-26)** – Added transparent portraits for all 12 specialists, set Crassus to +350%, and gave starter warehouses 6 loading slots.
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
 ## 📜 License
@@ -198,7 +200,7 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) for deta
 
 ## 🙏 Credits
 
-- **Icons** - Sourced from Anno 117: Pax Romana base game assets
+- **Portraits** - Original artwork generated with OpenAI GPT image models and bundled as transparent PNGs
 - **Modding Framework** - Anno modding community
 - **Inspiration** - Historical Gracchi family of Rome
 - **Support** - ☕ [Buy me a coffee on Ko-fi](https://ko-fi.com/mrfixit027)
@@ -225,10 +227,15 @@ When uploading to mod.io, use these details:
 
 **Maturity Rating:** Everyone
 
-**File to Upload:** `super-specialists-v2.2.0.zip` (from GitHub Releases)
+**File to Upload:** `super-specialists-v2.2.1.zip` (from GitHub Releases)
 
 **Changelog:**
 ```
+## [2.2.1] - 2026-12-26
+- Added 12 original transparent PNG portraits and wired them to specialist and buff icons
+- Reduced Crassus production from +450% to +350%
+- Raised level-1 warehouse and Granary loading slots to 6 from day one; upgrades have 8 and 12
+
 ## [2.2.0] - 2026-12-11
 - Every GUID and text ID is now inside the registered range 1500050000-1500059999; the last personal-range GUIDs from v1.0.4 are gone
 - 12 Gracchus specialists at 99 Denarii each replace the old roster (breaking: old specialist items are not preserved)

@@ -27,6 +27,9 @@ Complete technical documentation for modders and contributors who want to unders
 ### Naming Convention
 All specialists use **lastname firstname** format (e.g., "Gracchus Tiberius") to maintain thematic consistency with Roman history.
 
+### Specialist Portrait Assets
+All 12 specialists use original transparent 256x256 RGBA PNG portraits stored in `data/ui/fhd/base/icon_content/items_specialist/gracchi/`. Item and buff `IconFilename` values point to these bundled files.
+
 ### GUID Range
 Every mod-owned GUID and text ID stays inside `1500050000-1500059999`, registered to mrfixit in the [community GUID registry](https://github.com/anno-mods/GuidRanges/blob/main/117/guids.md). Never use the registry's personal-use range `2001000000-2001009999` in anything published; mod.io reviewers flag it. Check [references/guid.md](references/guid.md) before allocating IDs.
 
@@ -89,13 +92,13 @@ All 12 active items use Gracchus names. Each costs 99 Denarii and appears in the
 |------------|------|--------------|
 | Gracchus Tiberius | Production tier 1 | +150% productivity |
 | Gracchus Fulvia | Warehouse speed | +450% loading speed on warehouses, granaries, trading posts, and piers |
-| Gracchus Crassus | Production tier 2 | +450% productivity |
+| Gracchus Crassus | Production tier 2 | +350% productivity |
 | Gracchus Scipio | All residences | +5 population, +15 happiness, +10 to five other attributes |
 | Gracchus Gaius | Latium workforce | Adds all Latium workforce tiers to Latium residences in radius |
 | Gracchus Lucius | Albion workforce | Adds all Albion workforce tiers to Albion residences in radius |
 | Gracchus Agrippa | Aegyptus workforce | Adds all Aegyptus workforce tiers to Aegyptus residences in radius |
 | Gracchus Marcellus | Recruitment buildings | -75% recruitment cost, +300% recruitment speed, and broad unit upgrades |
-| Gracchus Duilius | Ship captain | Retained heavy-warship buffs |
+| Gracchus Duilius | Ship captain | Any ship (asset pool 38995); buffed hull, offense and range |
 | Gracchus Latinus | Latium fertility | All 14 Latium fertilities and lodes on the island |
 | Gracchus Britannicus | Albion fertility | All 15 Albion fertilities and lodes on the island |
 | Gracchus Aegyptius | Aegyptus fertility | All 15 Aegyptus fertilities and lodes on the island |
@@ -112,7 +115,7 @@ See [references/guid.md](references/guid.md) for active GUIDs and target groups.
 ### Warehouse Specialist, Storage and Ramps
 
 - **Fulvia**: a `BuildingBuff` with `WarehouseUpgrade/AdditionalLoadingSpeedInPercent` +450, targeting the asset pools 38564 (all 13 land warehouses), 160476 (the 3 Egyptian granaries), 37202 (trading posts) and 31666 (piers). The base game's own Mercury unload effect targets the same kinds of pools.
-- **Always on, not specialist-gated**: a buff can only change loading speed, a storage percentage and overflow risk. The ramp count (`LogisticNode/QueueConfiguration/ProcessingQueueParallelCount`) has no buff, so ramps are doubled by ModOps on the assets: 2 to 4, 4 to 8, 6 to 12. Level 1 assets hold no ramp node and inherit 2 from the Warehouse template.
+- **Always on, not specialist-gated**: a buff can only change loading speed, a storage percentage and overflow risk. The ramp count (`LogisticNode/QueueConfiguration/ProcessingQueueParallelCount`) has no buff, so ModOps set level 1 assets to 6 loading slots (from the template's 2), level 2 to 8, and level 3 to 12.
 - **Storage**: `Merge` on `StorageMax` only selects assets that already hold the node. Granary level 1 holds none and inherits 100 from the template, so it is set to 150 by a separate ModOp.
 - **Source of the values**: read from the game's `config.rda` with `RdaConsole extract` (bundled with the Anno Modding Tools extension); see the table in [references/guid.md](references/guid.md).
 
@@ -306,7 +309,7 @@ Template:
 - May conflict with other specialist mods using similar GUIDs
 
 ## Credits
-Created using Anno 1800 modding framework. Icons sourced from base game assets.
+The roster's custom portraits are original AI-generated artwork, bundled as transparent PNGs.
 
 ## Development
 - **Repository**: Ready for version control with .gitignore
@@ -332,7 +335,7 @@ Feel free to fork and extend this mod! This README contains comprehensive guidan
 
 #### 1. Gracchus Tiberius and Crassus - Production Masters
 - **GUIDs:** Tiberius item 1500050001, buff 1500050002; Crassus item 1500050031, buff 1500050032 (text IDs in [references/guid.md](references/guid.md))
-- **Effect:** +150% (Tiberius) or +450% (Crassus) productivity
+- **Effect:** +150% (Tiberius) or +350% (Crassus) productivity
 - **Template:** Item
 - **Scope:** ObjectsInArea (island-wide)
 - **Targets:** 38370 (All Production Buildings)
@@ -387,7 +390,7 @@ Each specialist needs **3 consecutive GUIDs**:
 #### Step 1: Choose GUIDs and Icon
 
 Pick a reserved three-GUID block recorded in `references/guid.md`.
-Choose icon from `/references/extracted_specialist_icons.txt`
+Add a 256x256 transparent PNG portrait under `data/ui/fhd/base/icon_content/items_specialist/gracchi/`.
 
 #### Step 2: Add Item to assets.xml
 
@@ -398,7 +401,7 @@ Copy Gracchus Gaius or Gracchus Tiberius item structure. Key sections:
 <Standard>
   <GUID>YOUR_GUID_X</GUID>
   <Name>Gracchus YourName</Name>
-  <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_XXX.png</IconFilename>
+  <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_yourname.png</IconFilename>
   <InfoDescription>YOUR_GUID_X+1</InfoDescription>
 </Standard>
 ```

@@ -112,7 +112,7 @@ All active item display names use the `Gracchus` prefix. `Name LineId` is the it
 | All-residence population/stats | Gracchus Scipio | 1500050010 | 1500050011 | 1500059906 | 1500050011 | 1500059907 |
 | Warehouse loading speed +450% | Gracchus Fulvia | 1500050013 | 1500050014 | 1500059908 | 1500050014 | 1500059909 |
 | Ship captain | Gracchus Duilius | 1500050016 | 1500050017 | 1500059910 | 1500050017 | 1500059911 |
-| Production +450% | Gracchus Crassus | 1500050031 | 1500050032 | 1500059924 | 1500050032 | 1500059925 |
+| Production +350% | Gracchus Crassus | 1500050031 | 1500050032 | 1500059924 | 1500050032 | 1500059925 |
 | Latium fertility | Gracchus Latinus | 1500050060 | 1500050061 to 1500050074 | 1500059950 | 1500059951 | 1500059952 |
 | Albion fertility | Gracchus Britannicus | 1500050080 | 1500050081 to 1500050095 | 1500059953 | 1500059954 | 1500059955 |
 | Aegyptus fertility | Gracchus Aegyptius | 1500050100 | 1500050101 to 1500050115 | 1500059956 | 1500059957 | 1500059958 |
@@ -121,24 +121,24 @@ Retired specialist assets: Diocles item/buff `1500050043/1500050044`; Maecenas `
 
 ## Warehouse Storage and Ramps
 
-Storage and ramps are always-on ModOps, because a specialist buff can change loading speed, a storage percentage and overflow risk, but not the ramp count (`LogisticNode/QueueConfiguration/ProcessingQueueParallelCount`). Game values were read from the game's `config.rda`. Level 1 assets hold no ramp node and inherit 2 from the Warehouse template; land warehouses hold `StorageMax` 0, and Granary level 1 holds none and inherits 100. Ramps are doubled at every level, so the gain grows with the level.
+Storage and ramps are always-on ModOps, because a specialist buff can change loading speed, a storage percentage and overflow risk, but not the ramp count (`LogisticNode/QueueConfiguration/ProcessingQueueParallelCount`). Game values were read from the game's `config.rda`. Level 1 assets hold no ramp node and inherit 2 from the Warehouse template; the mod raises them to 6. Level 2 and 3 have 8 and 12. Land warehouses hold `StorageMax` 0, and Granary level 1 holds none and inherits 100.
 
 | GUID | Asset | Level | Ramps, game to mod | Storage in tons, game to mod |
 | --- | --- | ---: | --- | --- |
-| 3310 | Warehouse Roman 01 | 1 | 2 to 4 | 0 to 50 |
+| 3310 | Warehouse Roman 01 | 1 | 2 to 6 | 0 to 50 |
 | 3311 | Warehouse Roman 02 | 2 | 4 to 8 | 0 to 50 |
 | 3312 | Warehouse Roman 03 | 3 | 6 to 12 | 0 to 50 |
 | 3313 | Warehouse Roman 04 (deprecated name) | 3 | 6 to 12 | 0 to 50 |
-| 7055 | Warehouse Roman Celtic 01 | 1 | 2 to 4 | 0 to 50 |
+| 7055 | Warehouse Roman Celtic 01 | 1 | 2 to 6 | 0 to 50 |
 | 7056 | Warehouse Roman Celtic 02 | 2 | 4 to 8 | 0 to 50 |
 | 7057 | Warehouse Roman Celtic 03 | 3 | 6 to 12 | 0 to 50 |
-| 149842 | Warehouse Greco Roman 01 | 1 | 2 to 4 | 0 to 50 |
+| 149842 | Warehouse Greco Roman 01 | 1 | 2 to 6 | 0 to 50 |
 | 149848 | Warehouse Greco Roman 02 | 2 | 4 to 8 | 0 to 50 |
 | 149849 | Warehouse Greco Roman 03 | 3 | 6 to 12 | 0 to 50 |
-| 182646 | Warehouse Greco Roman Embankment 01 | 1 | 2 to 4 | 0 to 50 |
+| 182646 | Warehouse Greco Roman Embankment 01 | 1 | 2 to 6 | 0 to 50 |
 | 182647 | Warehouse Greco Roman Embankment 02 | 2 | 4 to 8 | 0 to 50 |
 | 182648 | Warehouse Greco Roman Embankment 03 | 3 | 6 to 12 | 0 to 50 |
-| 152969 | Granary Egyptian 01 | 1 | 2 to 4 | 100 to 150 |
+| 152969 | Granary Egyptian 01 | 1 | 2 to 6 | 100 to 150 |
 | 153059 | Granary Egyptian 02 | 2 | 4 to 8 | 200 to 250 |
 | 153060 | Granary Egyptian 03 | 3 | 6 to 12 | 300 to 350 |
 
