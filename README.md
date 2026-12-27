@@ -231,6 +231,8 @@ When uploading to mod.io, use these details:
 
 **File to Upload:** `super-specialists-v2.3.0.zip` (from GitHub Releases)
 
+**Gallery Images:** Upload the banner and `img/modio-sales-2.3.0.jpg` TL;DR card.
+
 **Changelog:**
 ```
 ## [2.3.0] - 2026-12-27
