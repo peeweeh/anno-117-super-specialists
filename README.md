@@ -1,7 +1,7 @@
 # Super Specialists - Anno 117: Pax Romana
 
 [![Anno 117](https://img.shields.io/badge/Anno%20117-Pax%20Romana-red)](https://www.anno-union.com/games/anno-117-pax-romana/)
-[![Version](https://img.shields.io/badge/version-2.2.1-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
+[![Version](https://img.shields.io/badge/version-2.3.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrfixit027)
 
@@ -25,9 +25,9 @@ Overpowered specialists for Anno 117: Pax Romana, all bearing the Gracchus name.
 - **Materials Care Package** - One-use chest with 100 of each of the 13 Construction Materials
 - **Warehouse Storage** - Adds 50t to each normal warehouse tier and every Granary tier, including upgrades and the embankment tiers
 - **Warehouse Ramps** - Starter warehouses and Granaries have 6 parallel loading slots from day one; level 2 has 8 and level 3 has 12
-- **Regional Fertility** - Latinus, Britannicus, and Aegyptus give the island they are equipped on every fertility and lode of Latium, Albion, or Aegyptus
+- **Regional Fertility** - Latinus, Flora, and Isidora give the island they are equipped on every fertility and lode of Latium, Albion, or Aegyptus
 - **Extreme Buffs** - Designed for late-game empire domination
-- **Diplomacy Research** - Pax Amicitia greatly improves positive diplomacy actions with every faction; war and feud penalties are unchanged
+- **Diplomacy Research** - Pax Amicitia greatly improves positive diplomacy actions; war and feud penalties are unchanged
 - **Two Production Tiers** - +150% or +350% productivity
 - **Warehouse Speed** - Fulvia adds +450% loading speed to warehouses, granaries, trading posts, and piers
 - **Breaking Update** - The roster changes are not backward compatible with old specialist items
@@ -65,8 +65,8 @@ All specialists follow the **lastname firstname** naming convention (e.g., "Grac
 | **Gracchus Marcellus** | Army recruitment | -75% recruitment cost, +300% recruitment speed; +100% troop health, morale, and movement; +100 offense, defense, armor, shields, and attack speed |
 | **Gracchus Duilius** | Ships | Any ship: +40 archer, ballista and catapult offense, +200% self-repair, +1000% weapon range, +100 accuracy, +300% speed, +900% hull, +9 cargo, +100 discovery, -75% maintenance, -100% workforce upkeep |
 | **Gracchus Latinus** | Latium fertility | Gives the island all 14 Latium fertilities and lodes at 100% |
-| **Gracchus Britannicus** | Albion fertility | Gives the island all 15 Albion fertilities and lodes at 100% |
-| **Gracchus Aegyptius** | Aegyptus fertility | Gives the island all 15 Aegyptus fertilities and lodes at 100% |
+| **Gracchia Flora** | Albion fertility | Gives the island all 15 Albion fertilities and lodes at 100% |
+| **Gracchia Isidora** | Aegyptus fertility | Gives the island all 15 Aegyptus fertilities and lodes at 100% |
 
 Scipio adds +5 population, +15 happiness, and +10 health, fire safety, knowledge, belief, and prestige to all 14 residence types. Gaius, Lucius, and Agrippa supply the workforce tiers of Latium, Albion, and Aegyptus to that region's residences.
 
@@ -87,7 +87,9 @@ Each specialist is named after a real Roman historical figure:
 - **Crassus** - Marcus Licinius Crassus (115-53 BC), wealthiest man in Rome who subsidizes your housing costs
 - **Lucius** - Lucius Licinius Lucullus (118-56 BC), wealthy Roman general and administrator
 - **Agrippa** - Marcus Vipsanius Agrippa (63-12 BC), general and public builder under Augustus
-- **Latinus, Britannicus, Aegyptius** - Roman epithets meaning "of Latium", "of Britain", and "of Egypt"; each grants the fertilities of the matching region
+- **Latinus** - "of Latium"; grants Latium fertilities
+- **Flora** - Roman goddess of blossoms; grants Albion fertilities
+- **Isidora** - "gift of Isis"; grants Aegyptus fertilities
 
 ## 🎮 Usage
 
@@ -191,7 +193,7 @@ Before releasing:
 5. Upload to mod.io and GitHub
 
 ## 📝 Changelog
-- Latest: **2.2.1 (2026-12-26)** – Added transparent portraits for all 12 specialists, set Crassus to +350%, and gave starter warehouses 6 loading slots.
+- Latest: **2.3.0 (2026-12-27)** – Duilius works on any ship and hits much harder, better diplomacy research, two new names, and a 4K portrait fix.
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
 ## 📜 License
@@ -227,10 +229,16 @@ When uploading to mod.io, use these details:
 
 **Maturity Rating:** Everyone
 
-**File to Upload:** `super-specialists-v2.2.1.zip` (from GitHub Releases)
+**File to Upload:** `super-specialists-v2.3.0.zip` (from GitHub Releases)
 
 **Changelog:**
 ```
+## [2.3.0] - 2026-12-27
+- Duilius now works on any ship: +900% hull, +200% self-repair, +40 weapon offense, +1000% range, +100 accuracy, no workforce upkeep (replaces +300 attack speed)
+- Pax Amicitia research greatly improves positive diplomacy actions
+- Britannicus is now Gracchia Flora and Aegyptius is now Gracchia Isidora
+- Fixed blank specialist portraits at 4K
+
 ## [2.2.1] - 2026-12-26
 - Added 12 original transparent PNG portraits and wired them to specialist and buff icons
 - Reduced Crassus production from +450% to +350%

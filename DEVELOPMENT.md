@@ -100,8 +100,8 @@ All 12 active items use Gracchus names. Each costs 99 Denarii and appears in the
 | Gracchus Marcellus | Recruitment buildings | -75% recruitment cost, +300% recruitment speed, and broad unit upgrades |
 | Gracchus Duilius | Ship captain | Any ship (asset pool 38995); buffed hull, offense and range |
 | Gracchus Latinus | Latium fertility | All 14 Latium fertilities and lodes on the island |
-| Gracchus Britannicus | Albion fertility | All 15 Albion fertilities and lodes on the island |
-| Gracchus Aegyptius | Aegyptus fertility | All 15 Aegyptus fertilities and lodes on the island |
+| Gracchia Flora | Albion fertility | All 15 Albion fertilities and lodes on the island |
+| Gracchia Isidora | Aegyptus fertility | All 15 Aegyptus fertilities and lodes on the island |
 
 See [references/guid.md](references/guid.md) for active GUIDs and target groups.
 

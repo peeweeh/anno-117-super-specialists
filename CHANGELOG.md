@@ -3,8 +3,11 @@
 All notable changes to this project are documented here. This project follows Semantic Versioning.
 
 ## [Unreleased]
+
+## [2.3.0] - 2026-12-27
+- Renamed Gracchus Britannicus to Gracchia Flora and Gracchus Aegyptius to Gracchia Isidora; GUIDs and effects are unchanged
 - Duilius: now works on any ship, with +40 archer, ballista and catapult offense, +900% hull, +200% self-repair, +1000% weapon range, +100 accuracy and no workforce upkeep; replaces +300 attack speed
-- Boosted the positive diplomacy tendencies granted by Pax Amicitia research for all factions; war and feud penalties remain unchanged
+- Boosted the positive diplomacy tendencies granted by Pax Amicitia research; war and feud penalties remain unchanged
 - Fixed blank specialist portraits at 4K: icons are now also shipped under `data/ui/4k`
 
 ## [2.2.1] - 2026-12-26

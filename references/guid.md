@@ -114,8 +114,8 @@ All active item display names use the `Gracchus` prefix. `Name LineId` is the it
 | Ship captain | Gracchus Duilius | 1500050016 | 1500050017 | 1500059910 | 1500050017 | 1500059911 |
 | Production +350% | Gracchus Crassus | 1500050031 | 1500050032 | 1500059924 | 1500050032 | 1500059925 |
 | Latium fertility | Gracchus Latinus | 1500050060 | 1500050061 to 1500050074 | 1500059950 | 1500059951 | 1500059952 |
-| Albion fertility | Gracchus Britannicus | 1500050080 | 1500050081 to 1500050095 | 1500059953 | 1500059954 | 1500059955 |
-| Aegyptus fertility | Gracchus Aegyptius | 1500050100 | 1500050101 to 1500050115 | 1500059956 | 1500059957 | 1500059958 |
+| Albion fertility | Gracchia Flora | 1500050080 | 1500050081 to 1500050095 | 1500059953 | 1500059954 | 1500059955 |
+| Aegyptus fertility | Gracchia Isidora | 1500050100 | 1500050101 to 1500050115 | 1500059956 | 1500059957 | 1500059958 |
 
 Retired specialist assets: Diocles item/buff `1500050043/1500050044`; Maecenas `1500050046/1500050047`; Varro `1500050048/1500050049`; Columella `2001000100/2001000101`; Lucius `1500050019/1500050020`; Agrippa `1500050040/1500050041`; Cornelia `1500050007/1500050008`; Julia `2001000097/2001000098`; Cassius `1500050025/1500050026`; Marius `1500050034/1500050035`; Appius `1500050037/1500050038`. Do not reuse retired GUIDs for a different specialist. Lucius and Agrippa are active again as regional workforce specialists with new GUIDs; their retired GUIDs (the old production-building workforce items) stay retired.
 

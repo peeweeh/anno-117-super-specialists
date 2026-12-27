@@ -68,7 +68,7 @@
       <Values>
         <Standard>
           <GUID>1500050080</GUID>
-          <Name>Gracchus Britannicus</Name>
+          <Name>Gracchia Flora</Name>
           <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_britannicus.png</IconFilename>
           <InfoDescription>1500059954</InfoDescription>
         </Standard>
@@ -120,7 +120,7 @@
       <Values>
         <Standard>
           <GUID>1500050100</GUID>
-          <Name>Gracchus Aegyptius</Name>
+          <Name>Gracchia Isidora</Name>
           <IconFilename>data/ui/fhd/base/icon_content/items_specialist/gracchi/gracchus_aegyptius.png</IconFilename>
           <InfoDescription>1500059957</InfoDescription>
         </Standard>
