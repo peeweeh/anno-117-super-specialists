@@ -4,6 +4,9 @@ All notable changes to this project are documented here. This project follows Se
 
 ## [Unreleased]
 
+## [2.5.0] - 2026-12-27
+- Reduced Duilius's archer, ballista, and catapult weapon range bonus from +1000% to +200% to make target selection more manageable
+
 ## [2.4.0] - 2026-12-27
 - Made the auto-granted Materials Care Package reusable; each use grants 100 of each of the 13 Construction Materials
 

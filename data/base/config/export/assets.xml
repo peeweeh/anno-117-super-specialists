@@ -353,9 +353,9 @@
           <OffenseArcherModuleRangedUpgrade><Value>40</Value><Percental>0</Percental></OffenseArcherModuleRangedUpgrade>
           <OffenseBallistaModuleRangedUpgrade><Value>40</Value><Percental>0</Percental></OffenseBallistaModuleRangedUpgrade>
           <OffenseCatapultModuleRangedUpgrade><Value>40</Value><Percental>0</Percental></OffenseCatapultModuleRangedUpgrade>
-          <DistanceAttackRangeArcherModulePercentualUpgrade><Value>1000</Value><Percental>0</Percental></DistanceAttackRangeArcherModulePercentualUpgrade>
-          <DistanceAttackRangeBallistaModulePercentualUpgrade><Value>1000</Value><Percental>0</Percental></DistanceAttackRangeBallistaModulePercentualUpgrade>
-          <DistanceAttackRangeCatapultModulePercentualUpgrade><Value>1000</Value><Percental>0</Percental></DistanceAttackRangeCatapultModulePercentualUpgrade>
+          <DistanceAttackRangeArcherModulePercentualUpgrade><Value>200</Value><Percental>0</Percental></DistanceAttackRangeArcherModulePercentualUpgrade>
+          <DistanceAttackRangeBallistaModulePercentualUpgrade><Value>200</Value><Percental>0</Percental></DistanceAttackRangeBallistaModulePercentualUpgrade>
+          <DistanceAttackRangeCatapultModulePercentualUpgrade><Value>200</Value><Percental>0</Percental></DistanceAttackRangeCatapultModulePercentualUpgrade>
           <!-- "Upgrage" is the game's own spelling. Accuracy keeps long-range shots on target. -->
           <AccuracyArcherModuleUpgrade><Value>100</Value><Percental>0</Percental></AccuracyArcherModuleUpgrade>
           <AccuracyBallistaModuleUpgrage><Value>100</Value><Percental>0</Percental></AccuracyBallistaModuleUpgrage>

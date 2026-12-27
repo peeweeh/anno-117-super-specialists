@@ -1,7 +1,7 @@
 # Super Specialists - Anno 117: Pax Romana
 
 [![Anno 117](https://img.shields.io/badge/Anno%20117-Pax%20Romana-red)](https://www.anno-union.com/games/anno-117-pax-romana/)
-[![Version](https://img.shields.io/badge/version-2.4.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
+[![Version](https://img.shields.io/badge/version-2.5.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrfixit027)
 
@@ -63,7 +63,7 @@ All specialists follow the **lastname firstname** naming convention (e.g., "Grac
 | **Gracchus Lucius** | Albion workforce | Supplies all Albion workforce tiers to Albion residences within radius |
 | **Gracchus Agrippa** | Aegyptus workforce | Supplies all Aegyptus workforce tiers to Aegyptus residences within radius |
 | **Gracchus Marcellus** | Army recruitment | -75% recruitment cost, +300% recruitment speed; +100% troop health, morale, and movement; +100 offense, defense, armor, shields, and attack speed |
-| **Gracchus Duilius** | Ships | Any ship: +40 archer, ballista and catapult offense, +200% self-repair, +1000% weapon range, +100 accuracy, +300% speed, +900% hull, +9 cargo, +100 discovery, -75% maintenance, -100% workforce upkeep |
+| **Gracchus Duilius** | Ships | Any ship: +40 archer, ballista and catapult offense, +200% self-repair, +200% weapon range, +100 accuracy, +300% speed, +900% hull, +9 cargo, +100 discovery, -75% maintenance, -100% workforce upkeep |
 | **Gracchus Latinus** | Latium fertility | Gives the island all 14 Latium fertilities and lodes at 100% |
 | **Gracchia Flora** | Albion fertility | Gives the island all 15 Albion fertilities and lodes at 100% |
 | **Gracchia Isidora** | Aegyptus fertility | Gives the island all 15 Aegyptus fertilities and lodes at 100% |
@@ -194,7 +194,7 @@ Before releasing:
 5. Upload to mod.io and GitHub
 
 ## 📝 Changelog
-- Latest: **2.4.0 (2026-12-27)** – The Materials Care Package chest can now be used repeatedly.
+- Latest: **2.5.0 (2026-12-27)** – Reduced Duilius's weapon range bonus to +200% for better target behavior.
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
 ## 📜 License
@@ -230,12 +230,17 @@ When uploading to mod.io, use these details:
 
 **Maturity Rating:** Everyone
 
-**File to Upload:** `super-specialists-v2.4.0.zip` (from GitHub Releases)
+**File to Upload:** `super-specialists-v2.5.0.zip` (from GitHub Releases)
 
-**Gallery Images:** Upload the banner and `img/modio-sales-2.4.0.jpg` TL;DR card.
+**Gallery Images:** Upload the banner and `img/modio-sales-2.5.0.jpg` TL;DR card.
 
 **Changelog:**
 ```
+## [2.5.0] - 2026-12-27
+- Reduced Duilius's archer, ballista, and catapult weapon range bonus from +1000% to +200% for more manageable target behavior
+
+## [2.4.0] - 2026-12-27
+- Made the auto-granted Materials Care Package reusable; each use grants 100 of each of the 13 Construction Materials
 ## [2.4.0] - 2026-12-27
 - Made the auto-granted Materials Care Package reusable; each use grants 100 of each of the 13 Construction Materials
 
