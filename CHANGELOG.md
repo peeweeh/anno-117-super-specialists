@@ -4,6 +4,9 @@ All notable changes to this project are documented here. This project follows Se
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-27
+- Made the auto-granted Materials Care Package reusable; each use grants 100 of each of the 13 Construction Materials
+
 ## [2.3.0] - 2026-12-27
 - Renamed Gracchus Britannicus to Gracchia Flora and Gracchus Aegyptius to Gracchia Isidora; GUIDs and effects are unchanged
 - Duilius: now works on any ship, with +40 archer, ballista and catapult offense, +900% hull, +200% self-repair, +1000% weapon range, +100 accuracy and no workforce upkeep; replaces +300 attack speed

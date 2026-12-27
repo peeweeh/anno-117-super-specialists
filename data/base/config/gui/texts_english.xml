@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?><ModOps>
 <ModOp Add="/TextExport/Texts"><Text><Text>Gracchi Materials Care Package</Text><LineId>1500059940</LineId></Text></ModOp>
-<ModOp Add="/TextExport/Texts"><Text><Text>Contains 100 of each of the 13 Construction Materials.</Text><LineId>1500059941</LineId></Text></ModOp>
+<ModOp Add="/TextExport/Texts"><Text><Text>Reusable chest: grants 100 of each of the 13 Construction Materials every time it is used.</Text><LineId>1500059941</LineId></Text></ModOp>
 <ModOp Add="/TextExport/Texts"><Text><Text>Gracchus Latinus</Text><LineId>1500059950</LineId></Text></ModOp>
 <ModOp Add="/TextExport/Texts"><Text><Text>Gracchus Latinus gives the island every Latium fertility and lode: Flax, Grapes, Mackerel, Oysters, Lavender, Olives, Iron, Murex Snails, Sandarac, Minerals, Marble, Sturgeon, Gold and Resin.</Text><LineId>1500059951</LineId></Text></ModOp>
 <ModOp Add="/TextExport/Texts"><Text><Text>All Latium Fertilities</Text><LineId>1500059952</LineId></Text></ModOp>

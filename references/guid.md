@@ -82,7 +82,7 @@ The Aegyptus workforce names remain provisional pending extracted game-data conf
 | Gracchi Legacy Chest | 1500050050 | Mod-owned; grants the specialist roster and starter goods |
 | Gracchi Legacy Chest text | 1500059936 | Mod-owned chest label LineId/OasisId |
 | Auto-grant trigger | 1500050052 | Mod-owned start trigger; grants chest `1500050050` |
-| Gracchi Materials Care Package | 1500050053 | Mod-owned one-use chest; grants 100 of each of 13 Construction Materials |
+| Gracchi Materials Care Package | 1500050053 | Mod-owned reusable chest; grants 100 of each of 13 Construction Materials per use |
 | Materials Care Package text | 1500059940, 1500059941 | Mod-owned name and description LineId/OasisId values |
 | Materials Care Package trigger | 1500050054 | Separate mod-owned start trigger; grants chest `1500050053` |
 

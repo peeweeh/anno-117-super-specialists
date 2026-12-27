@@ -1,7 +1,7 @@
 # Super Specialists - Anno 117: Pax Romana
 
 [![Anno 117](https://img.shields.io/badge/Anno%20117-Pax%20Romana-red)](https://www.anno-union.com/games/anno-117-pax-romana/)
-[![Version](https://img.shields.io/badge/version-2.3.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
+[![Version](https://img.shields.io/badge/version-2.4.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrfixit027)
 
@@ -22,7 +22,7 @@ Overpowered specialists for Anno 117: Pax Romana, all bearing the Gracchus name.
 - **Custom Portraits** - 12 original transparent PNG portraits, bundled with the mod and used by specialist items and buffs
 - **99 Denarii Each** - Purchasable from traders or granted by the
   **Gracchi Legacy Chest** (auto-granted at game start)
-- **Materials Care Package** - One-use chest with 100 of each of the 13 Construction Materials
+- **Materials Care Package** - Reusable chest with 100 of each of the 13 Construction Materials per use
 - **Warehouse Storage** - Adds 50t to each normal warehouse tier and every Granary tier, including upgrades and the embankment tiers
 - **Warehouse Ramps** - Starter warehouses and Granaries have 6 parallel loading slots from day one; level 2 has 8 and level 3 has 12
 - **Regional Fertility** - Latinus, Flora, and Isidora give the island they are equipped on every fertility and lode of Latium, Albion, or Aegyptus
@@ -105,8 +105,9 @@ works independently if you'd rather buy specialists one at a time.
 
 ### 🎁 Gracchi Materials Care Package
 
-A separate one-use chest, auto-granted by its own trigger, contains 100 each of Timber, Tiles, Concrete,
-Marble, Mosaics, Rope, Sails, Weapons, Armour, Wattle & Daub, Granite, Mud Bricks, and Limestone Bricks.
+This chest is auto-granted once by its own trigger, but stays after use. Each click grants 100 each of
+Timber, Tiles, Concrete, Marble, Mosaics, Rope, Sails, Weapons, Armour, Wattle & Daub, Granite, Mud Bricks,
+and Limestone Bricks.
 
 ### Balance Notes
 
@@ -193,7 +194,7 @@ Before releasing:
 5. Upload to mod.io and GitHub
 
 ## 📝 Changelog
-- Latest: **2.3.0 (2026-12-27)** – Duilius works on any ship and hits much harder, better diplomacy research, two new names, and a 4K portrait fix.
+- Latest: **2.4.0 (2026-12-27)** – The Materials Care Package chest can now be used repeatedly.
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
 ## 📜 License
@@ -221,7 +222,7 @@ When uploading to mod.io, use these details:
 
 **Name:** Super Specialists
 
-**Summary:** 12 Gracchus specialists for three regions, including a workforce and a fertility specialist per region, an all-residence stat specialist, and an army master, with a one-use materials chest.
+**Summary:** 12 Gracchus specialists for three regions, including workforce and fertility specialists for three regions, an all-residence stat specialist, an army master, and a reusable materials chest.
 
 **Description:** paste the contents of [modio.html](modio.html)
 
@@ -229,12 +230,15 @@ When uploading to mod.io, use these details:
 
 **Maturity Rating:** Everyone
 
-**File to Upload:** `super-specialists-v2.3.0.zip` (from GitHub Releases)
+**File to Upload:** `super-specialists-v2.4.0.zip` (from GitHub Releases)
 
-**Gallery Images:** Upload the banner and `img/modio-sales-2.3.0.jpg` TL;DR card.
+**Gallery Images:** Upload the banner and `img/modio-sales-2.4.0.jpg` TL;DR card.
 
 **Changelog:**
 ```
+## [2.4.0] - 2026-12-27
+- Made the auto-granted Materials Care Package reusable; each use grants 100 of each of the 13 Construction Materials
+
 ## [2.3.0] - 2026-12-27
 - Duilius now works on any ship: +900% hull, +200% self-repair, +40 weapon offense, +1000% range, +100 accuracy, no workforce upkeep (replaces +300 attack speed)
 - Pax Amicitia research greatly improves positive diplomacy actions

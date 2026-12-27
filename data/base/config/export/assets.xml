@@ -649,7 +649,7 @@
     </Asset>
   </ModOp>
 
-  <!-- Gracchi Materials Care Package item 1500050053; text IDs 1500059940/1500059941; 100 each of 13 construction materials. -->
+  <!-- Gracchi Materials Care Package item 1500050053; reusable, grants 100 each of 13 construction materials. -->
   <ModOp GUID="41350" Type="addNextSibling">
     <Asset>
       <Template>ItemWithUI</Template>
@@ -706,7 +706,7 @@
               </ActionList>
             </Values>
           </ItemActions>
-          <DestroyOnClick>1</DestroyOnClick>
+          <DestroyOnClick>0</DestroyOnClick>
         </ItemWithUI>
       </Values>
     </Asset>
