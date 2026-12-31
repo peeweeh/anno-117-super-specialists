@@ -93,7 +93,7 @@ All 12 active items use Gracchus names. Each costs 99 Denarii and appears in the
 | Gracchus Tiberius | Production tier 1 | +150% productivity |
 | Gracchus Fulvia | Warehouse speed | +450% loading speed on warehouses, granaries, trading posts, and piers |
 | Gracchus Crassus | Production tier 2 | +350% productivity |
-| Gracchus Scipio | All residences | +5 population, +15 happiness, +10 to five other attributes |
+| Gracchus Scipio | All residences | +5 population |
 | Gracchus Gaius | Latium workforce | Adds all Latium workforce tiers to Latium residences in radius |
 | Gracchus Lucius | Albion workforce | Adds all Albion workforce tiers to Albion residences in radius |
 | Gracchus Agrippa | Aegyptus workforce | Adds all Aegyptus workforce tiers to Aegyptus residences in radius |
@@ -112,12 +112,10 @@ See [references/guid.md](references/guid.md) for active GUIDs and target groups.
 - **Adding a fertility**: add a buff, append its GUID to the item's `Buffs`, append the building GUIDs to `Targets`, and update the table in [references/guid.md](references/guid.md).
 - **Unverified in game**: `ObjectsInArea` with `AddedFertility`, and many `AddedFertility` buffs stacking on one building. If a building honors only one of its buffs, fall back to one item per fertility group.
 
-### Warehouse Specialist, Storage and Ramps
+### Warehouse Specialist
 
 - **Fulvia**: a `BuildingBuff` with `WarehouseUpgrade/AdditionalLoadingSpeedInPercent` +450, targeting the asset pools 38564 (all 13 land warehouses), 160476 (the 3 Egyptian granaries), 37202 (trading posts) and 31666 (piers). The base game's own Mercury unload effect targets the same kinds of pools.
-- **Always on, not specialist-gated**: a buff can only change loading speed, a storage percentage and overflow risk. The ramp count (`LogisticNode/QueueConfiguration/ProcessingQueueParallelCount`) has no buff, so ModOps set level 1 assets to 6 loading slots (from the template's 2), level 2 to 8, and level 3 to 12.
-- **Storage**: `Merge` on `StorageMax` only selects assets that already hold the node. Granary level 1 holds none and inherits 100 from the template, so it is set to 150 by a separate ModOp.
-- **Source of the values**: read from the game's `config.rda` with `RdaConsole extract` (bundled with the Anno Modding Tools extension); see the table in [references/guid.md](references/guid.md).
+- **Storage and ramps**: moved to [Oddities](https://github.com/peeweeh/anno-117-oddities) in 3.0.0; no buff can change them, so they were never specialist effects.
 
 ### Historical Context
 - **Tiberius Gracchus** (163-133 BC): Roman tribune who championed land reform for the common people
@@ -351,7 +349,7 @@ Feel free to fork and extend this mod! This README contains comprehensive guidan
 
 #### 3. Gracchus Scipio - Residence Master
 - **GUIDs:** item 1500050010, buff 1500050011
-- **Effect:** +5 population, +15 happiness, +10 to five other attributes
+- **Effect:** +5 population
 - **Template:** ItemWithBoost
 - **Scope:** Radius
 - **Targets:** All 14 residence assets (list in [references/guid.md](references/guid.md))

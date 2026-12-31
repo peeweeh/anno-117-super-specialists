@@ -1,7 +1,7 @@
 # Super Specialists - Anno 117: Pax Romana
 
 [![Anno 117](https://img.shields.io/badge/Anno%20117-Pax%20Romana-red)](https://www.anno-union.com/games/anno-117-pax-romana/)
-[![Version](https://img.shields.io/badge/version-2.5.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
+[![Version](https://img.shields.io/badge/version-3.0.0-blue)](https://github.com/peeweeh/anno-117-super-specialists/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrfixit027)
 
@@ -22,12 +22,8 @@ Overpowered specialists for Anno 117: Pax Romana, all bearing the Gracchus name.
 - **Custom Portraits** - 12 original transparent PNG portraits, bundled with the mod and used by specialist items and buffs
 - **99 Denarii Each** - Purchasable from traders or granted by the
   **Gracchi Legacy Chest** (auto-granted at game start)
-- **Materials Care Package** - Reusable chest with 100 of each of the 13 Construction Materials per use
-- **Warehouse Storage** - Adds 50t to each normal warehouse tier and every Granary tier, including upgrades and the embankment tiers
-- **Warehouse Ramps** - Starter warehouses and Granaries have 6 parallel loading slots from day one; level 2 has 8 and level 3 has 12
 - **Regional Fertility** - Latinus, Flora, and Isidora give the island they are equipped on every fertility and lode of Latium, Albion, or Aegyptus
 - **Extreme Buffs** - Designed for late-game empire domination
-- **Diplomacy Research** - Pax Amicitia greatly improves positive diplomacy actions; war and feud penalties are unchanged
 - **Two Production Tiers** - +150% or +350% productivity
 - **Warehouse Speed** - Fulvia adds +450% loading speed to warehouses, granaries, trading posts, and piers
 - **Breaking Update** - The roster changes are not backward compatible with old specialist items
@@ -58,7 +54,7 @@ All specialists follow the **lastname firstname** naming convention (e.g., "Grac
 | **Gracchus Tiberius** | Production tier 1 | +150% productivity |
 | **Gracchus Fulvia** | Warehouse speed | +450% loading speed for warehouses, granaries, trading posts, and piers |
 | **Gracchus Crassus** | Production tier 2 | +350% productivity |
-| **Gracchus Scipio** | All residences | +5 population, +15 happiness, +10 health, fire safety, knowledge, belief, and prestige |
+| **Gracchus Scipio** | All residences | +5 population |
 | **Gracchus Gaius** | Latium workforce | Supplies all Latium workforce tiers to Latium residences within radius |
 | **Gracchus Lucius** | Albion workforce | Supplies all Albion workforce tiers to Albion residences within radius |
 | **Gracchus Agrippa** | Aegyptus workforce | Supplies all Aegyptus workforce tiers to Aegyptus residences within radius |
@@ -68,7 +64,7 @@ All specialists follow the **lastname firstname** naming convention (e.g., "Grac
 | **Gracchia Flora** | Albion fertility | Gives the island all 15 Albion fertilities and lodes at 100% |
 | **Gracchia Isidora** | Aegyptus fertility | Gives the island all 15 Aegyptus fertilities and lodes at 100% |
 
-Scipio adds +5 population, +15 happiness, and +10 health, fire safety, knowledge, belief, and prestige to all 14 residence types. Gaius, Lucius, and Agrippa supply the workforce tiers of Latium, Albion, and Aegyptus to that region's residences.
+Scipio adds +5 population to all 14 residence types. Gaius, Lucius, and Agrippa supply the workforce tiers of Latium, Albion, and Aegyptus to that region's residences.
 
 The fertility specialists work island-wide: equip one on an island to give that island every fertility and lode of its region at 100%. Other islands are unaffected. They add fertility to the buildings that need it; the island's own fertility list does not change, and mines and quarries still need their mountain slots.
 
@@ -99,15 +95,10 @@ Each specialist is named after a real Roman historical figure:
 
 ### 🎁 Gracchi Legacy Chest
 
-The Legacy Chest is auto-granted once at game start and contains all 12 specialists plus 75 each of
-Timber, Tiles, Concrete, Marble, Mosaics, Wattle & Daub, and Granite. The trader purchase option still
+The Legacy Chest is auto-granted once at game start and contains all 12 specialists, with 5 Duilius. The trader purchase option still
 works independently if you'd rather buy specialists one at a time.
 
-### 🎁 Gracchi Materials Care Package
-
-This chest is auto-granted once by its own trigger, but stays after use. Each click grants 100 each of
-Timber, Tiles, Concrete, Marble, Mosaics, Rope, Sails, Weapons, Armour, Wattle & Daub, Granite, Mud Bricks,
-and Limestone Bricks.
+Warehouse storage, loading slots, the materials chest, and the diplomacy boost moved to [Oddities](https://github.com/peeweeh/anno-117-oddities) in 3.0.0.
 
 ### Balance Notes
 
@@ -117,7 +108,7 @@ and Limestone Bricks.
 
 ### Production and Warehouse Specialists
 
-Choose between the two Gracchus production specialists: +150% or +350% productivity. Warehouse effects are separate: Fulvia adds +450% loading speed to warehouses, granaries, trading posts, and piers. Storage (+50t) and loading slots (6 on level 1, 8 on level 2, 12 on level 3) are always on for every warehouse and Granary tier, because specialists cannot change them. The values are fixed, with no global power toggle.
+Choose between the two Gracchus production specialists: +150% or +350% productivity. Fulvia is separate and adds +450% loading speed to warehouses, granaries, trading posts, and piers. The values are fixed, with no global power toggle.
 
 ## ⚠️ Compatibility
 
@@ -194,7 +185,7 @@ Before releasing:
 5. Upload to mod.io and GitHub
 
 ## 📝 Changelog
-- Latest: **2.5.0 (2026-12-27)** – Reduced Duilius's weapon range bonus to +200% for better target behavior.
+- Latest: **3.0.0 (2026-12-28)** – Specialists only; everything else moved to [Oddities](https://github.com/peeweeh/anno-117-oddities).
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
 ## 📜 License
@@ -222,7 +213,9 @@ When uploading to mod.io, use these details:
 
 **Name:** Super Specialists
 
-**Summary:** 12 Gracchus specialists for three regions, including workforce and fertility specialists for three regions, an all-residence stat specialist, an army master, and a reusable materials chest.
+**Summary:** 12 wildly overpowered relatives in one free chest: production maniacs, fertility wizards, a shouty drill sergeant and five death-boat admirals. Balance not included.
+
+**Release notes:** Spring cleaning! The warehouses and chests moved out to Oddities. You now get FIVE Duilius, and Scipio stopped doing your residents' chores: he only adds population.
 
 **Description:** paste the contents of [modio.html](modio.html)
 
@@ -230,12 +223,17 @@ When uploading to mod.io, use these details:
 
 **Maturity Rating:** Everyone
 
-**File to Upload:** `super-specialists-v2.5.0.zip` (from GitHub Releases)
+**File to Upload:** `super-specialists-v3.0.0.zip` (from GitHub Releases)
 
-**Gallery Images:** Upload the banner and `img/modio-sales-2.5.0.jpg` TL;DR card.
+**Gallery Images:** Upload the banner and `img/modio-sales-3.0.0.jpg` TL;DR card.
 
 **Changelog:**
 ```
+## [3.0.0] - 2026-12-28
+- Breaking: moved everything that is not a specialist to the separate Oddities mod: +50t storage, 6/8/12 loading slots, the Materials Care Package, and the Pax Amicitia diplomacy boost
+- The Legacy Chest now grants only the 12 specialists; its 75-each starter goods are gone because the Oddities materials chest covers them
+- Update both mods together: a saved Materials Care Package keeps its GUID and needs Oddities to exist
+
 ## [2.5.0] - 2026-12-27
 - Reduced Duilius's archer, ballista, and catapult weapon range bonus from +1000% to +200% for more manageable target behavior
 

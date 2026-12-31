@@ -186,7 +186,8 @@
           <OasisId>1500059907</OasisId>
         </Text>
         
-      <BuildingUpgrade><AdditionalAttributes><Population><AmountOrPercent><Value>5</Value><Percental>0</Percental></AmountOrPercent></Population><Happiness><AmountOrPercent><Value>15</Value><Percental>0</Percental></AmountOrPercent></Happiness><Health><AmountOrPercent><Value>10</Value><Percental>0</Percental></AmountOrPercent></Health><FireSafety><AmountOrPercent><Value>10</Value><Percental>0</Percental></AmountOrPercent></FireSafety><Knowledge><AmountOrPercent><Value>10</Value><Percental>0</Percental></AmountOrPercent></Knowledge><Belief><AmountOrPercent><Value>10</Value><Percental>0</Percental></AmountOrPercent></Belief><Prestige><AmountOrPercent><Value>10</Value><Percental>0</Percental></AmountOrPercent></Prestige></AdditionalAttributes></BuildingUpgrade></Values>
+      <!-- Population only: happiness, health and similar bonuses made residents' needs look solved. -->
+      <BuildingUpgrade><AdditionalAttributes><Population><AmountOrPercent><Value>5</Value><Percental>0</Percental></AmountOrPercent></Population></AdditionalAttributes></BuildingUpgrade></Values>
     </Asset>
   </ModOp>
 
@@ -463,29 +464,6 @@
   
   
 
-  <!-- Add 50t to every normal warehouse tier and the Granary upgrades, including embankment tiers. Only assets that already hold StorageMax are selected; Granary level 1 is set below. -->
-  <ModOp Merge="//Asset[Values/Standard/GUID = '3310' or Values/Standard/GUID = '3311' or Values/Standard/GUID = '3312' or Values/Standard/GUID = '3313' or Values/Standard/GUID = '7055' or Values/Standard/GUID = '7056' or Values/Standard/GUID = '7057' or Values/Standard/GUID = '149842' or Values/Standard/GUID = '149848' or Values/Standard/GUID = '149849' or Values/Standard/GUID = '182646' or Values/Standard/GUID = '182647' or Values/Standard/GUID = '182648' or Values/Standard/GUID = '153059' or Values/Standard/GUID = '153060']/Values/Warehouse/WarehouseStorage/StorageMax">
-    <StorageMax>
-      <ModValue Insert="self::node() + 50" />
-    </StorageMax>
-  </ModOp>
-
-  <!-- Granary level 1 has no StorageMax of its own and inherits 100 from the Warehouse template, so it is set explicitly to 100 + 50. -->
-  <ModOp Type="merge" GUID="152969" Path="/Values/Warehouse">
-    <WarehouseStorage><StorageMax>150</StorageMax></WarehouseStorage>
-  </ModOp>
-
-  <!-- Give level 1 warehouses and Granaries 6 loading slots from the start; upgraded tiers get 8 and 12. -->
-  <ModOp Type="merge" GUID="3310,7055,149842,182646,152969" Path="/Values/LogisticNode/QueueConfiguration">
-    <ProcessingQueueParallelCount>6</ProcessingQueueParallelCount>
-  </ModOp>
-  <ModOp Type="merge" GUID="3311,7056,149848,182647,153059" Path="/Values/LogisticNode/QueueConfiguration">
-    <ProcessingQueueParallelCount>8</ProcessingQueueParallelCount>
-  </ModOp>
-  <ModOp Type="merge" GUID="3312,7057,149849,182648,3313,153060" Path="/Values/LogisticNode/QueueConfiguration">
-    <ProcessingQueueParallelCount>12</ProcessingQueueParallelCount>
-  </ModOp>
-
   <!-- Gracchus Marcellus Item GUID 1500050055; Buff GUID 1500050056; all-recruitment army specialist. -->
   <ModOp GUID="41350" Type="addNextSibling">
     <Asset>
@@ -621,88 +599,14 @@
             <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
             <Values>
               <ActionList>
-                <Actions><Item>
-                    <Action>
-                      <Template>ActionAddGoodsToItemContainer</Template>
-                      <Values>
-                        <Action />
-                        <ActionAddGoodsToItemContainer>
-                          <Goods>
-                            <Item><Good><Value>2174</Value></Good><Amount><Value>75</Value></Amount></Item>
-                            <Item><Good><Value>2176</Value></Good><Amount><Value>75</Value></Amount></Item>
-                            <Item><Good><Value>2178</Value></Good><Amount><Value>75</Value></Amount></Item>
-                            <Item><Good><Value>2179</Value></Good><Amount><Value>75</Value></Amount></Item>
-                            <Item><Good><Value>2152</Value></Good><Amount><Value>75</Value></Amount></Item>
-                            <Item><Good><Value>2169</Value></Good><Amount><Value>75</Value></Amount></Item>
-                            <Item><Good><Value>31709</Value></Good><Amount><Value>75</Value></Amount></Item>
-                          </Goods>
-                        </ActionAddGoodsToItemContainer>
-                      </Values>
-                    </Action>
-                  </Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050001</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050004</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050010</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050013</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050016</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050031</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050055</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050060</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050080</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050100</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050120</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050122</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item></Actions>
-              </ActionList>
-            </Values>
-          </ItemActions>
-          <DestroyOnClick>0</DestroyOnClick>
-        </ItemWithUI>
-      </Values>
-    </Asset>
-  </ModOp>
-
-  <!-- Gracchi Materials Care Package item 1500050053; reusable, grants 100 each of 13 construction materials. -->
-  <ModOp GUID="41350" Type="addNextSibling">
-    <Asset>
-      <Template>ItemWithUI</Template>
-      <Values>
-        <Standard>
-          <GUID>1500050053</GUID>
-          <Name>Gracchi Materials Care Package</Name>
-          <IconFilename>data/ui/fhd/base/icon_content/items_specialist/roman_male/icon_3d_roman_male_69.png</IconFilename>
-          <InfoDescription>1500059941</InfoDescription>
-        </Standard>
-        <Text>
-          <LocaText><English><Text>Gracchi Materials Care Package</Text><Status>Exported</Status><ExportCount>1</ExportCount></English></LocaText>
-          <OasisId>1500059940</OasisId>
-        </Text>
-        <Item>
-          <Rarity>Mythic</Rarity>
-          <HasAction>1</HasAction>
-          <ItemType>NonSocketable</ItemType>
-          <IsMetaItem>1</IsMetaItem>
-        </Item>
-        <Locked><DefaultLockedState>0</DefaultLockedState></Locked>
-        <ItemWithUI>
-          <ItemActions>
-            <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-            <Values>
-              <ActionList>
-                <Actions>
-                  <Item>
-                    <Action>
-                      <Template>ActionAddGoodsToItemContainer</Template>
-                      <Values>
-                        <Action />
-                        <ActionAddGoodsToItemContainer>
-                          <Goods>
-                            <Item><Good><Value>2174</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>2176</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>2178</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>2179</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>2152</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>2171</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>2172</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>2173</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>13810</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>2169</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>31709</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>151704</Value></Good><Amount><Value>100</Value></Amount></Item>
-                            <Item><Good><Value>151705</Value></Good><Amount><Value>100</Value></Amount></Item>
-                          </Goods>
-                        </ActionAddGoodsToItemContainer>
-                      </Values>
-                    </Action>
-                  </Item>
-                </Actions>
+                <Actions><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050001</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050004</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050010</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050013</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item>
+                <!-- Five Duilius, one per ship: the grant action has no amount field, so it is repeated. -->
+                <Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050016</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item>
+                <Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050016</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item>
+                <Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050016</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item>
+                <Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050016</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item>
+                <Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050016</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item>
+                <Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050031</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050055</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050060</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050080</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050100</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050120</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item><Item><Action><Template>ActionAddItemToMetaStorage</Template><Values><Action /><ActionAddItemToMetaStorage><ItemGUID><Value>1500050122</Value></ItemGUID></ActionAddItemToMetaStorage></Values></Action></Item></Actions>
               </ActionList>
             </Values>
           </ItemActions>
@@ -759,62 +663,6 @@
       </TriggerSetup>
     </Values>
   </Asset>
-
-  <!-- Separate trigger so existing saves receive the new care package too. -->
-  <Asset>
-    <Template>Trigger</Template>
-    <Values>
-      <Standard>
-        <GUID>1500050054</GUID>
-        <Name>Trigger Gracchi Materials Auto Unlock</Name>
-      </Standard>
-      <Trigger>
-        <TriggerCondition>
-          <Template>ConditionPlayerCounter</Template>
-          <Values>
-            <Condition />
-            <ConditionPlayerCounter>
-              <PlayerCounter>PatronDevotion</PlayerCounter>
-              <Context>44348</Context>
-              <ComparisonOp>MoreThan</ComparisonOp>
-              <CounterAmount>-1</CounterAmount>
-            </ConditionPlayerCounter>
-            <ConditionLocationProps />
-            <ConditionCounterProps />
-            <ConditionPropsComparable />
-            <ConditionPropsExaminableObjects />
-          </Values>
-        </TriggerCondition>
-        <TriggerActions>
-          <Item>
-            <TriggerAction>
-              <Template>ActionAddItemToMetaStorage</Template>
-              <Values>
-                <Action />
-                <ActionAddItemToMetaStorage>
-                  <ItemGUID><Value>1500050053</Value></ItemGUID>
-                </ActionAddItemToMetaStorage>
-              </Values>
-            </TriggerAction>
-          </Item>
-        </TriggerActions>
-      </Trigger>
-      <TriggerSetup>
-        <AutoRegisterTrigger>1</AutoRegisterTrigger>
-        <UsedBySecondParties>0</UsedBySecondParties>
-      </TriggerSetup>
-    </Values>
-  </Asset>
-
-  <!-- Pax Amicitia research improves positive diplomatic action tendencies (GUID 82426 only; the 82427 variant is untouched). -->
-  <ModOp Merge="@82426/DiplomacyImpactTendency/TendencyValues">
-    <MakePeace><Value>200</Value></MakePeace>
-    <RequestAllianceTreaty><Value>500</Value></RequestAllianceTreaty>
-    <Subjugate><Value>700</Value></Subjugate>
-    <RequestDefensiveTreaty><Value>150</Value></RequestDefensiveTreaty>
-    <RequestNonAggressionTreaty><Value>200</Value></RequestNonAggressionTreaty>
-    <RequestTradeTreaty><Value>200</Value></RequestTradeTreaty>
-  </ModOp>
 
 </ModOps>
 

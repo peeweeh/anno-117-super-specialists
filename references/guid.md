@@ -69,7 +69,6 @@ The Aegyptus workforce names remain provisional pending extracted game-data conf
 | Production Buildings | 38370 | Global productivity and regional industry target group; site lists 143 buildings |
 | Warehouses | 38564 | Asset pool of all 13 land warehouse GUIDs, every level and variant (verified in extracted game data); Fulvia target |
 | Recruitment Building group | 53358 | Barracks, Equitum Campus, and Siege Workshop; reference/sample GUID, loader confirmation pending |
-| Storage capacity targets | Land warehouses `3310`, `3311`, `3312`, `3313`, `7055`, `7056`, `7057`, `149842`, `149848`, `149849`, `182646`, `182647`, `182648`; Granary `152969`, `153059`, `153060` | +50t per instance via `WarehouseStorage/StorageMax`; Granary level 1 holds no node and is set to 150 explicitly; see Warehouse Storage and Ramps |
 | Egyptian Granaries | 160476 | Asset pool of Granary `152969`, `153059`, `153060`; Fulvia target |
 | Piers | 31666 | Asset pool of Harbor Pier `31608`, `31611`, `179570`; Fulvia target |
 | Trading Posts | 37202 | Asset pool of the Roman `184413`, Roman Celtic `184412` and Egyptian `159313` kontor pools, including Aegyptus river posts; Fulvia target |
@@ -79,12 +78,12 @@ The Aegyptus workforce names remain provisional pending extracted game-data conf
 | Roman trader reward pools | 43018, 43021, 43019, 43020 | Specialist trader integration |
 | Aegyptus trader reward pools | 174416 (Heron), 174410 (Kandis) | Each trader's `OfferedItems` pool in the game data; specialist trader integration; in-game confirmation pending |
 | Trader item-slot assets | 32777, 27124, 32778, 27079, 153067, 153069 | Specialist vendor slot ModOp |
-| Gracchi Legacy Chest | 1500050050 | Mod-owned; grants the specialist roster and starter goods |
+| Gracchi Legacy Chest | 1500050050 | Mod-owned; grants the specialist roster |
 | Gracchi Legacy Chest text | 1500059936 | Mod-owned chest label LineId/OasisId |
 | Auto-grant trigger | 1500050052 | Mod-owned start trigger; grants chest `1500050050` |
-| Gracchi Materials Care Package | 1500050053 | Mod-owned reusable chest; grants 100 of each of 13 Construction Materials per use |
-| Materials Care Package text | 1500059940, 1500059941 | Mod-owned name and description LineId/OasisId values |
-| Materials Care Package trigger | 1500050054 | Separate mod-owned start trigger; grants chest `1500050053` |
+| Moved to Oddities | 1500050053, 1500059940, 1500059941 | Materials Care Package item and texts; owned by [Oddities](https://github.com/peeweeh/anno-117-oddities) since 3.0.0, which retired item 1500050053 |
+| Retired materials trigger | 1500050054 | Removed in 3.0.0. Do not reuse: Oddities checks for it to detect older versions of this mod |
+| Reserved for Oddities | 1500050200-1500050203, 1500059970-1500059972 | Allocated in the Oddities catalog; do not use here |
 
 Aegyptus river-post assets in the Trading Posts group:
 
@@ -95,8 +94,6 @@ Aegyptus river-post assets in the Trading Posts group:
 | Grand River Post | 150645 |
 
 Epistrategos Heron is seller GUID `153067` and Kandis of Kashta is seller GUID `153069`; their `OfferedItems` reward pools are `174416` and `174410`. The earlier guesses `153068` (another Aegyptus trader participant), `153070` (the Thresher character), and the Port of Naukratis building `153121` hold no `RewardPool/ItemsPool` node and are not targeted. Confirm Aegyptus stock in game.
-
-Construction Material goods granted by the Materials Care Package, 100 each: Timber `2174`, Tiles `2176`, Concrete `2178`, Marble `2179`, Mosaics `2152`, Rope `2171`, Sails `2172`, Weapons `2173`, Armour `13810`, Wattle & Daub `2169`, Granite `31709`, Mud Bricks `151704`, and Limestone Bricks `151705`. The Legacy Chest's existing starter kit remains at 75 each of Timber, Tiles, Concrete, Marble, Mosaics, Wattle & Daub, and Granite.
 
 ## Active Gracchus Roster GUIDs
 
@@ -118,31 +115,6 @@ All active item display names use the `Gracchus` prefix. `Name LineId` is the it
 | Aegyptus fertility | Gracchia Isidora | 1500050100 | 1500050101 to 1500050115 | 1500059956 | 1500059957 | 1500059958 |
 
 Retired specialist assets: Diocles item/buff `1500050043/1500050044`; Maecenas `1500050046/1500050047`; Varro `1500050048/1500050049`; Columella `2001000100/2001000101`; Lucius `1500050019/1500050020`; Agrippa `1500050040/1500050041`; Cornelia `1500050007/1500050008`; Julia `2001000097/2001000098`; Cassius `1500050025/1500050026`; Marius `1500050034/1500050035`; Appius `1500050037/1500050038`. Do not reuse retired GUIDs for a different specialist. Lucius and Agrippa are active again as regional workforce specialists with new GUIDs; their retired GUIDs (the old production-building workforce items) stay retired.
-
-## Warehouse Storage and Ramps
-
-Storage and ramps are always-on ModOps, because a specialist buff can change loading speed, a storage percentage and overflow risk, but not the ramp count (`LogisticNode/QueueConfiguration/ProcessingQueueParallelCount`). Game values were read from the game's `config.rda`. Level 1 assets hold no ramp node and inherit 2 from the Warehouse template; the mod raises them to 6. Level 2 and 3 have 8 and 12. Land warehouses hold `StorageMax` 0, and Granary level 1 holds none and inherits 100.
-
-| GUID | Asset | Level | Ramps, game to mod | Storage in tons, game to mod |
-| --- | --- | ---: | --- | --- |
-| 3310 | Warehouse Roman 01 | 1 | 2 to 6 | 0 to 50 |
-| 3311 | Warehouse Roman 02 | 2 | 4 to 8 | 0 to 50 |
-| 3312 | Warehouse Roman 03 | 3 | 6 to 12 | 0 to 50 |
-| 3313 | Warehouse Roman 04 (deprecated name) | 3 | 6 to 12 | 0 to 50 |
-| 7055 | Warehouse Roman Celtic 01 | 1 | 2 to 6 | 0 to 50 |
-| 7056 | Warehouse Roman Celtic 02 | 2 | 4 to 8 | 0 to 50 |
-| 7057 | Warehouse Roman Celtic 03 | 3 | 6 to 12 | 0 to 50 |
-| 149842 | Warehouse Greco Roman 01 | 1 | 2 to 6 | 0 to 50 |
-| 149848 | Warehouse Greco Roman 02 | 2 | 4 to 8 | 0 to 50 |
-| 149849 | Warehouse Greco Roman 03 | 3 | 6 to 12 | 0 to 50 |
-| 182646 | Warehouse Greco Roman Embankment 01 | 1 | 2 to 6 | 0 to 50 |
-| 182647 | Warehouse Greco Roman Embankment 02 | 2 | 4 to 8 | 0 to 50 |
-| 182648 | Warehouse Greco Roman Embankment 03 | 3 | 6 to 12 | 0 to 50 |
-| 152969 | Granary Egyptian 01 | 1 | 2 to 6 | 100 to 150 |
-| 153059 | Granary Egyptian 02 | 2 | 4 to 8 | 200 to 250 |
-| 153060 | Granary Egyptian 03 | 3 | 6 to 12 | 300 to 350 |
-
-Harbor warehouses (trading posts) and piers have their own ramp and pier values and are not changed. Fulvia raises their loading speed through buff targets only.
 
 ## Regional Workforce Specialists
 

@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This project follows Se
 
 ## [Unreleased]
 
+## [3.0.0] - 2026-12-28
+- Breaking: moved everything that is not a specialist to the separate [Oddities](https://github.com/peeweeh/anno-117-oddities) mod: +50t storage, 6/8/12 loading slots, the Materials Care Package, and the Pax Amicitia diplomacy boost
+- The Legacy Chest now grants only the 12 specialists; its 75-each starter goods are gone because the Oddities materials chest covers them
+- The Legacy Chest grants 5 Gracchus Duilius instead of 1
+- Scipio now gives only +5 population; his happiness, health, fire safety, knowledge, belief and prestige bonuses are removed
+- Update both mods together: a saved Materials Care Package keeps its GUID and needs Oddities to exist
+
 ## [2.5.0] - 2026-12-27
 - Reduced Duilius's archer, ballista, and catapult weapon range bonus from +1000% to +200% to make target selection more manageable
 
