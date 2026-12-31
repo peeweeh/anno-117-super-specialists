@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><LineId>1500059900</LineId><Text>그라쿠스 티베리우스</Text></Text>
+    <Text><LineId>1500059901</LineId><Text>생산성 150%</Text></Text>
+    <Text><LineId>1500050002</LineId><Text>티베리우스는 봄 이후로 눈을 깜빡인 적이 없다. 색깔의 소리가 들리는데, 색깔들이 더 빨리 일하란다. 생산성 +150%.</Text></Text>
+    <Text><LineId>1500059924</LineId><Text>그라쿠스 크라수스</Text></Text>
+    <Text><LineId>1500059925</LineId><Text>생산성 350%</Text></Text>
+    <Text><LineId>1500050032</LineId><Text>크라수스는 거울 속 자신에게 월세를 받는다. 거울 속 그는 무서워서 제때 낸다. 생산성 +350%.</Text></Text>
+    <Text><LineId>1500059908</LineId><Text>그라쿠스 풀비아</Text></Text>
+    <Text><LineId>1500059909</LineId><Text>창고 속도 450%</Text></Text>
+    <Text><LineId>1500050014</LineId><Text>풀비아가 눈썹 하나를 치켜올리자 짐꾼이 하늘을 날았다. 창고, 곡물 창고, 교역소, 부두의 적재 속도 +450%.</Text></Text>
+    <Text><LineId>1500059906</LineId><Text>그라쿠스 스키피오</Text></Text>
+    <Text><LineId>1500059907</LineId><Text>모든 주택의 관리인</Text></Text>
+    <Text><LineId>1500050011</LineId><Text>스키피오는 한니발을 이긴 뒤 이층 침대를 발견했고 다시는 뒤돌아보지 않았다. 라티움, 알비온, 아이깁투스 주택의 인구 +5. 아무도 편하지 않다.</Text></Text>
+    <Text><LineId>1500059902</LineId><Text>그라쿠스 가이우스</Text></Text>
+    <Text><LineId>1500059903</LineId><Text>라티움 노동력</Text></Text>
+    <Text><LineId>1500050005</LineId><Text>가이우스에겐 승합차가 있다. 바퀴가 없다는 건 아무도 말해주지 않았다. 근처 라티움 주택에 라티움의 모든 계층 노동력을 공급한다.</Text></Text>
+    <Text><LineId>1500059959</LineId><Text>그라쿠스 루키우스</Text></Text>
+    <Text><LineId>1500059960</LineId><Text>알비온 노동력</Text></Text>
+    <Text><LineId>1500050121</LineId><Text>루키우스는 태어날 때부터 축축했고 그 얘기는 하지 않는다. 알비온의 모든 계층 노동력을 질척거리며 근처 주택까지 끌고 온다.</Text></Text>
+    <Text><LineId>1500059961</LineId><Text>그라쿠스 아그리파</Text></Text>
+    <Text><LineId>1500059962</LineId><Text>아이깁투스 노동력</Text></Text>
+    <Text><LineId>1500050123</LineId><Text>아그리파는 부피의 40%가 모래다. 흔들면 아이깁투스의 모든 계층 노동력이 주택 근처에 우수수 떨어진다.</Text></Text>
+    <Text><LineId>1500059932</LineId><Text>그라쿠스 마르켈루스</Text></Text>
+    <Text><LineId>1500059933</LineId><Text>군단 훈련 교관</Text></Text>
+    <Text><LineId>1500050056</LineId><Text>마르켈루스의 속삭임은 암포라를 깨뜨린다. 징집 비용 -75%, 징집 속도 +300%, 병사들은 순수한 공포로 더 강해진다.</Text></Text>
+    <Text><LineId>1500059910</LineId><Text>그라쿠스 두일리우스</Text></Text>
+    <Text><LineId>1500059911</LineId><Text>고삐 풀린 제해권</Text></Text>
+    <Text><LineId>1500050017</LineId><Text>두일리우스는 다른 배를 깨문다. 법적으로는 해전 전술이다. 모든 배에 선체 +900%, 자가 수리 +200%, 궁수·발리스타·투석기 공격 +40, 사거리 +200%, 명중률 증가, 속도 +300%, 화물 +9, 탐색 +100, 유지비 -75%, 필요 노동력 -100%.</Text></Text>
+    <Text><LineId>1500059950</LineId><Text>그라쿠스 라티누스</Text></Text>
+    <Text><LineId>1500059951</LineId><Text>라티누스가 흙에게 속삭이면 흙은 좋다고 한다. 한번은 샌들을 심었더니 올리브가 났다. 섬이 라티움의 모든 비옥도와 광맥을 얻는다: 아마, 포도, 고등어, 굴, 라벤더, 올리브, 철, 뿔고둥, 산다락, 광물, 대리석, 철갑상어, 금, 수지.</Text></Text>
+    <Text><LineId>1500059952</LineId><Text>라티움의 모든 비옥도</Text></Text>
+    <Text><LineId>1500059953</LineId><Text>그라키아 플로라</Text></Text>
+    <Text><LineId>1500059954</LineId><Text>플로라는 늪과 대화한다. 늪의 대답은 주로 비버 뒷담화다. 섬이 알비온의 모든 비옥도와 광맥을 얻는다: 아마, 조랑말, 보리, 약초, 염료 식물, 함초, 작은 새, 철, 구리, 주석, 화강암, 비버, 조개껍데기, 은, 수지.</Text></Text>
+    <Text><LineId>1500059955</LineId><Text>알비온의 모든 비옥도</Text></Text>
+    <Text><LineId>1500059956</LineId><Text>그라키아 이시도라</Text></Text>
+    <Text><LineId>1500059957</LineId><Text>이시도라가 모래 언덕에 재채기를 하자 샐러드가 됐다. 하마들은 그녀를 매니저로 여긴다. 섬이 아이깁투스의 모든 비옥도와 광맥을 얻는다: 아마, 포도, 라벤더, 올리브, 보리, 철, 광물, 구리, 주석, 화강암, 참깨, 푸른 연꽃, 하마, 석류, 금.</Text></Text>
+    <Text><LineId>1500059958</LineId><Text>아이깁투스의 모든 비옥도</Text></Text>
+  </ModOp>
+</ModOps>

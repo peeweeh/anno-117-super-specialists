@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><LineId>1500059900</LineId><Text>グラックス・ティベリウス</Text></Text>
+    <Text><LineId>1500059901</LineId><Text>生産性150%</Text></Text>
+    <Text><LineId>1500050002</LineId><Text>ティベリウスは春から一度もまばたきしていない。色の声が聞こえ、色は「もっと速く働け」と言う。生産性+150%。</Text></Text>
+    <Text><LineId>1500059924</LineId><Text>グラックス・クラッスス</Text></Text>
+    <Text><LineId>1500059925</LineId><Text>生産性350%</Text></Text>
+    <Text><LineId>1500050032</LineId><Text>クラッススは自分の鏡像から家賃を取る。鏡像は恐怖のあまり期日どおりに払う。生産性+350%。</Text></Text>
+    <Text><LineId>1500059908</LineId><Text>グラックス・フルウィア</Text></Text>
+    <Text><LineId>1500059909</LineId><Text>倉庫速度450%</Text></Text>
+    <Text><LineId>1500050014</LineId><Text>フルウィアが片眉を上げたら、荷運び人が空を飛んだ。倉庫・穀物庫・交易所・桟橋の積み込み速度+450%。</Text></Text>
+    <Text><LineId>1500059906</LineId><Text>グラックス・スキピオ</Text></Text>
+    <Text><LineId>1500059907</LineId><Text>全住宅の管理人</Text></Text>
+    <Text><LineId>1500050011</LineId><Text>スキピオはハンニバルを破り、その後二段ベッドと出会って二度と振り返らなかった。ラティウム、アルビオン、アイギュプトの住宅の人口+5。誰も快適ではない。</Text></Text>
+    <Text><LineId>1500059902</LineId><Text>グラックス・ガイウス</Text></Text>
+    <Text><LineId>1500059903</LineId><Text>ラティウムの労働力</Text></Text>
+    <Text><LineId>1500050005</LineId><Text>ガイウスはバンを持っている。タイヤがないことは誰も教えていない。近くのラティウム住宅にラティウム全階層の労働力を提供する。</Text></Text>
+    <Text><LineId>1500059959</LineId><Text>グラックス・ルキウス</Text></Text>
+    <Text><LineId>1500059960</LineId><Text>アルビオンの労働力</Text></Text>
+    <Text><LineId>1500050121</LineId><Text>ルキウスは生まれつき湿っているが、その話はしたがらない。アルビオン全階層の労働力を、ずっとびちゃびちゃ言わせながら近くの住宅まで引きずってくる。</Text></Text>
+    <Text><LineId>1500059961</LineId><Text>グラックス・アグリッパ</Text></Text>
+    <Text><LineId>1500059962</LineId><Text>アイギュプトの労働力</Text></Text>
+    <Text><LineId>1500050123</LineId><Text>アグリッパは体積の40%が砂。振ると、アイギュプト全階層の労働力が住宅のそばにこぼれ落ちる。</Text></Text>
+    <Text><LineId>1500059932</LineId><Text>グラックス・マルケッルス</Text></Text>
+    <Text><LineId>1500059933</LineId><Text>軍団の鬼教官</Text></Text>
+    <Text><LineId>1500050056</LineId><Text>マルケッルスのささやきはアンフォラを割る。徴兵コスト-75%、徴兵速度+300%。兵士は恐怖のあまり強くなる。</Text></Text>
+    <Text><LineId>1500059910</LineId><Text>グラックス・ドゥイリウス</Text></Text>
+    <Text><LineId>1500059911</LineId><Text>解き放たれた制海権</Text></Text>
+    <Text><LineId>1500050017</LineId><Text>ドゥイリウスは他の船に噛みつく。法的には海戦戦術だ。すべての船に船体+900%、自己修理+200%、弓兵・バリスタ・投石機の攻撃+40、射程+200%、命中向上、速度+300%、積載+9、探索+100、維持費-75%、必要労働力-100%。</Text></Text>
+    <Text><LineId>1500059950</LineId><Text>グラックス・ラティヌス</Text></Text>
+    <Text><LineId>1500059951</LineId><Text>ラティヌスが土にささやくと、土は「はい」と言う。サンダルを植えてオリーブが生えたこともある。島はラティウムの全適性と鉱床を得る：亜麻、ブドウ、サバ、牡蠣、ラベンダー、オリーブ、鉄、ムレックス貝、サンダラック、鉱物、大理石、チョウザメ、金、樹脂。</Text></Text>
+    <Text><LineId>1500059952</LineId><Text>ラティウムの全適性</Text></Text>
+    <Text><LineId>1500059953</LineId><Text>グラッキア・フローラ</Text></Text>
+    <Text><LineId>1500059954</LineId><Text>フローラは沼と話す。沼の返事はたいていビーバーの噂話。島はアルビオンの全適性と鉱床を得る：亜麻、ポニー、大麦、ハーブ、染色植物、アッケシソウ、小鳥、鉄、銅、錫、花崗岩、ビーバー、貝殻、銀、樹脂。</Text></Text>
+    <Text><LineId>1500059955</LineId><Text>アルビオンの全適性</Text></Text>
+    <Text><LineId>1500059956</LineId><Text>グラッキア・イシドラ</Text></Text>
+    <Text><LineId>1500059957</LineId><Text>イシドラが砂丘にくしゃみをしたら、サラダになった。カバたちは彼女をマネージャーだと思っている。島はアイギュプトの全適性と鉱床を得る：亜麻、ブドウ、ラベンダー、オリーブ、大麦、鉄、鉱物、銅、錫、花崗岩、ゴマ、青い睡蓮、カバ、ザクロ、金。</Text></Text>
+    <Text><LineId>1500059958</LineId><Text>アイギュプトの全適性</Text></Text>
+  </ModOp>
+</ModOps>

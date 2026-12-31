@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><LineId>1500059900</LineId><Text>格拉古·提比略</Text></Text>
+    <Text><LineId>1500059901</LineId><Text>生產力150%</Text></Text>
+    <Text><LineId>1500050002</LineId><Text>提比略從春天起就沒眨過眼。他聽得見顏色，顏色說：做快點。生產力+150%。</Text></Text>
+    <Text><LineId>1500059924</LineId><Text>格拉古·克拉蘇</Text></Text>
+    <Text><LineId>1500059925</LineId><Text>生產力350%</Text></Text>
+    <Text><LineId>1500050032</LineId><Text>克拉蘇向自己的倒影收房租。倒影出於恐懼，每次都準時繳。生產力+350%。</Text></Text>
+    <Text><LineId>1500059908</LineId><Text>格拉古·富爾維婭</Text></Text>
+    <Text><LineId>1500059909</LineId><Text>倉庫速度450%</Text></Text>
+    <Text><LineId>1500050014</LineId><Text>富爾維婭挑了一下眉毛，一個搬運工就學會了飛。倉庫、糧倉、貿易站和碼頭的裝卸速度+450%。</Text></Text>
+    <Text><LineId>1500059906</LineId><Text>格拉古·西庇阿</Text></Text>
+    <Text><LineId>1500059907</LineId><Text>全體住宅總管</Text></Text>
+    <Text><LineId>1500050011</LineId><Text>西庇阿打敗了漢尼拔，後來發現了上下鋪，從此再沒回頭。拉丁姆、阿爾比恩和埃及的住宅人口+5。沒人睡得舒服。</Text></Text>
+    <Text><LineId>1500059902</LineId><Text>格拉古·蓋烏斯</Text></Text>
+    <Text><LineId>1500059903</LineId><Text>拉丁姆勞動力</Text></Text>
+    <Text><LineId>1500050005</LineId><Text>蓋烏斯有一台廂型車。車沒有輪子，但沒人告訴他。為附近的拉丁姆住宅提供所有階層的勞動力。</Text></Text>
+    <Text><LineId>1500059959</LineId><Text>格拉古·盧修斯</Text></Text>
+    <Text><LineId>1500059960</LineId><Text>阿爾比恩勞動力</Text></Text>
+    <Text><LineId>1500050121</LineId><Text>盧修斯打出生起就是濕的，而且拒絕討論。他一路啪嗒啪嗒，把阿爾比恩所有階層的勞動力拖到附近住宅。</Text></Text>
+    <Text><LineId>1500059961</LineId><Text>格拉古·阿格里帕</Text></Text>
+    <Text><LineId>1500059962</LineId><Text>埃及勞動力</Text></Text>
+    <Text><LineId>1500050123</LineId><Text>阿格里帕有40%是沙子。搖一搖，埃及所有階層的勞動力就掉在當地住宅旁邊。</Text></Text>
+    <Text><LineId>1500059932</LineId><Text>格拉古·馬塞勒斯</Text></Text>
+    <Text><LineId>1500059933</LineId><Text>軍團魔鬼教官</Text></Text>
+    <Text><LineId>1500050056</LineId><Text>馬塞勒斯的悄悄話能震裂雙耳陶罐。招募成本-75%，招募速度+300%，士兵純靠嚇變得更強。</Text></Text>
+    <Text><LineId>1500059910</LineId><Text>格拉古·杜伊利烏斯</Text></Text>
+    <Text><LineId>1500059911</LineId><Text>制海權全開</Text></Text>
+    <Text><LineId>1500050017</LineId><Text>杜伊利烏斯會咬別人的船。法律上這叫海戰戰術。任意船隻獲得：船體+900%，自我修復+200%，弓箭手、弩砲和投石機攻擊+40，射程+200%，精準度提升，航速+300%，貨位+9，探索+100，維護費-75%，所需勞動力-100%。</Text></Text>
+    <Text><LineId>1500059950</LineId><Text>格拉古·拉提努斯</Text></Text>
+    <Text><LineId>1500059951</LineId><Text>拉提努斯對泥土說悄悄話，泥土說好。他曾種下一隻涼鞋，收成了橄欖。島嶼獲得拉丁姆的全部肥力和礦藏：亞麻、葡萄、鯖魚、牡蠣、薰衣草、橄欖、鐵、骨螺、山達脂、礦物、大理石、鱘魚、金和樹脂。</Text></Text>
+    <Text><LineId>1500059952</LineId><Text>拉丁姆全部肥力</Text></Text>
+    <Text><LineId>1500059953</LineId><Text>格拉基婭·芙洛拉</Text></Text>
+    <Text><LineId>1500059954</LineId><Text>芙洛拉會跟沼澤聊天。沼澤會回話，多半是河狸的八卦。島嶼獲得阿爾比恩的全部肥力和礦藏：亞麻、矮種馬、大麥、藥草、染料植物、海蓬菜、小鳥、鐵、銅、錫、花崗岩、河狸、貝殼、白銀和樹脂。</Text></Text>
+    <Text><LineId>1500059955</LineId><Text>阿爾比恩全部肥力</Text></Text>
+    <Text><LineId>1500059956</LineId><Text>格拉基婭·伊西多拉</Text></Text>
+    <Text><LineId>1500059957</LineId><Text>伊西多拉對著沙丘打了個噴嚏，沙丘現在是一盤沙拉。河馬們認定她是經理。島嶼獲得埃及的全部肥力和礦藏：亞麻、葡萄、薰衣草、橄欖、大麥、鐵、礦物、銅、錫、花崗岩、芝麻、藍蓮花、河馬、石榴和金。</Text></Text>
+    <Text><LineId>1500059958</LineId><Text>埃及全部肥力</Text></Text>
+  </ModOp>
+</ModOps>

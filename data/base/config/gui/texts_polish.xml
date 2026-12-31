@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><LineId>1500059900</LineId><Text>Gracchus Tiberius</Text></Text>
+    <Text><LineId>1500059901</LineId><Text>Produkcja 150%</Text></Text>
+    <Text><LineId>1500050002</LineId><Text>Tiberius nie mrugnął od wiosny. Słyszy kolory, a one mówią: pracować szybciej. Produkcja +150%.</Text></Text>
+    <Text><LineId>1500059924</LineId><Text>Gracchus Crassus</Text></Text>
+    <Text><LineId>1500059925</LineId><Text>Produkcja 350%</Text></Text>
+    <Text><LineId>1500050032</LineId><Text>Crassus pobiera czynsz od własnego odbicia. Płaci na czas, ze strachu. Produkcja +350%.</Text></Text>
+    <Text><LineId>1500059908</LineId><Text>Gracchus Fulvia</Text></Text>
+    <Text><LineId>1500059909</LineId><Text>Szybkość magazynu 450%</Text></Text>
+    <Text><LineId>1500050014</LineId><Text>Fulvia raz uniosła brew i tragarz odkrył sztukę latania. Szybkość załadunku w magazynach, spichlerzach, faktoriach i na pomostach +450%.</Text></Text>
+    <Text><LineId>1500059906</LineId><Text>Gracchus Scipio</Text></Text>
+    <Text><LineId>1500059907</LineId><Text>Zarządca wszystkich domostw</Text></Text>
+    <Text><LineId>1500050011</LineId><Text>Scipio pokonał Hannibala, potem odkrył łóżka piętrowe i nigdy nie spojrzał wstecz. +5 mieszkańców w domach w Latium, Albionie i Aegyptusie. Nikomu nie jest wygodnie.</Text></Text>
+    <Text><LineId>1500059902</LineId><Text>Gracchus Gaius</Text></Text>
+    <Text><LineId>1500059903</LineId><Text>Siła robocza Latium</Text></Text>
+    <Text><LineId>1500050005</LineId><Text>Gaius ma furgonetkę. Furgonetka nie ma kół i nikt mu o tym nie powiedział. Wszystkie poziomy siły roboczej Latium dla pobliskich domów.</Text></Text>
+    <Text><LineId>1500059959</LineId><Text>Gracchus Lucius</Text></Text>
+    <Text><LineId>1500059960</LineId><Text>Siła robocza Albionu</Text></Text>
+    <Text><LineId>1500050121</LineId><Text>Lucius jest wilgotny od urodzenia i nie chce o tym rozmawiać. Wlecze wszystkie poziomy siły roboczej Albionu do pobliskich domów, chlupocząc przez całą drogę.</Text></Text>
+    <Text><LineId>1500059961</LineId><Text>Gracchus Agrippa</Text></Text>
+    <Text><LineId>1500059962</LineId><Text>Siła robocza Aegyptusu</Text></Text>
+    <Text><LineId>1500050123</LineId><Text>Agrippa to w 40 procentach piasek. Potrząśnij nim, a przy egipskich domach wypadną wszystkie poziomy siły roboczej Aegyptusu.</Text></Text>
+    <Text><LineId>1500059932</LineId><Text>Gracchus Marcellus</Text></Text>
+    <Text><LineId>1500059933</LineId><Text>Instruktor legionu</Text></Text>
+    <Text><LineId>1500050056</LineId><Text>Marcellus szepcze tak głośno, że pękają amfory. Koszt rekrutacji -75%, szybkość rekrutacji +300%, a wojsko robi się silniejsze z czystego przerażenia.</Text></Text>
+    <Text><LineId>1500059910</LineId><Text>Gracchus Duilius</Text></Text>
+    <Text><LineId>1500059911</LineId><Text>Rozpętana dominacja na morzu</Text></Text>
+    <Text><LineId>1500050017</LineId><Text>Duilius gryzie inne statki. Formalnie to taktyka morska. Każdy statek zyskuje +900% kadłuba, +200% samonaprawy, +40 do ataku łuczników, balist i katapult, +200% zasięgu, lepszą celność, +300% szybkości, +9 ładunku, +100 odkrywania, -75% utrzymania i -100% zapotrzebowania na siłę roboczą.</Text></Text>
+    <Text><LineId>1500059950</LineId><Text>Gracchus Latinus</Text></Text>
+    <Text><LineId>1500059951</LineId><Text>Latinus szepcze do ziemi, a ziemia mówi „tak”. Raz posadził sandał i zebrał oliwki. Wyspa zyskuje wszystkie urodzajności i złoża Latium: len, winogrona, makrele, ostrygi, lawendę, oliwki, żelazo, ślimaki murex, sandarak, minerały, marmur, jesiotry, złoto i żywicę.</Text></Text>
+    <Text><LineId>1500059952</LineId><Text>Wszystkie urodzajności Latium</Text></Text>
+    <Text><LineId>1500059953</LineId><Text>Gracchia Flora</Text></Text>
+    <Text><LineId>1500059954</LineId><Text>Flora rozmawia z bagnami. Bagna odpowiadają, głównie plotkami o bobrach. Wyspa zyskuje wszystkie urodzajności i złoża Albionu: len, kucyki, jęczmień, zioła, rośliny barwnikowe, solankę, małe ptaki, żelazo, miedź, cynę, granit, bobry, muszle, srebro i żywicę.</Text></Text>
+    <Text><LineId>1500059955</LineId><Text>Wszystkie urodzajności Albionu</Text></Text>
+    <Text><LineId>1500059956</LineId><Text>Gracchia Isidora</Text></Text>
+    <Text><LineId>1500059957</LineId><Text>Isidora kichnęła na wydmę i teraz to sałatka. Hipopotamy uważają ją za swoją kierowniczkę. Wyspa zyskuje wszystkie urodzajności i złoża Aegyptusu: len, winogrona, lawendę, oliwki, jęczmień, żelazo, minerały, miedź, cynę, granit, sezam, błękitny lotos, hipopotamy, granaty i złoto.</Text></Text>
+    <Text><LineId>1500059958</LineId><Text>Wszystkie urodzajności Aegyptusu</Text></Text>
+  </ModOp>
+</ModOps>

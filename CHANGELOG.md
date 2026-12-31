@@ -5,6 +5,7 @@ All notable changes to this project are documented here. This project follows Se
 ## [Unreleased]
 
 ## [3.0.0] - 2026-12-28
+- In-game text in all 12 game languages; mod description in 11 (`modinfo.json` has no Brazilian slot)
 - Breaking: moved everything that is not a specialist to the separate [Oddities](https://github.com/peeweeh/anno-117-oddities) mod: +50t storage, 6/8/12 loading slots, the Materials Care Package, and the Pax Amicitia diplomacy boost
 - The Legacy Chest now grants only the 12 specialists; its 75-each starter goods are gone because the Oddities materials chest covers them
 - The Legacy Chest grants 5 Gracchus Duilius instead of 1

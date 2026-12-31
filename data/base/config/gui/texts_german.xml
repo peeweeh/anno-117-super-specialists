@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><LineId>1500059900</LineId><Text>Gracchus Tiberius</Text></Text>
+    <Text><LineId>1500059901</LineId><Text>Produktion 150 %</Text></Text>
+    <Text><LineId>1500050002</LineId><Text>Tiberius hat seit dem Frühling nicht geblinzelt. Er kann Farben hören, und die sagen: schneller arbeiten. Produktion +150 %.</Text></Text>
+    <Text><LineId>1500059924</LineId><Text>Gracchus Crassus</Text></Text>
+    <Text><LineId>1500059925</LineId><Text>Produktion 350 %</Text></Text>
+    <Text><LineId>1500050032</LineId><Text>Crassus verlangt von seinem eigenen Spiegelbild Miete. Es zahlt pünktlich, aus Angst. Produktion +350 %.</Text></Text>
+    <Text><LineId>1500059908</LineId><Text>Gracchus Fulvia</Text></Text>
+    <Text><LineId>1500059909</LineId><Text>Lagertempo 450 %</Text></Text>
+    <Text><LineId>1500050014</LineId><Text>Fulvia hob einmal eine Augenbraue, und ein Träger lernte fliegen. Ladetempo an Lagerhaus, Kornspeicher, Kontor und Anleger +450 %.</Text></Text>
+    <Text><LineId>1500059906</LineId><Text>Gracchus Scipio</Text></Text>
+    <Text><LineId>1500059907</LineId><Text>Verwalter aller Wohnhäuser</Text></Text>
+    <Text><LineId>1500050011</LineId><Text>Scipio schlug Hannibal, entdeckte dann das Etagenbett und blickte nie zurück. +5 Einwohner je Wohnhaus in Latium, Albion und Aegyptus. Niemand liegt bequem.</Text></Text>
+    <Text><LineId>1500059902</LineId><Text>Gracchus Gaius</Text></Text>
+    <Text><LineId>1500059903</LineId><Text>Arbeitskräfte aus Latium</Text></Text>
+    <Text><LineId>1500050005</LineId><Text>Gaius hat einen Lieferwagen. Er hat keine Räder, und niemand hat es ihm gesagt. Alle Arbeitskraftstufen Latiums für nahe latinische Wohnhäuser.</Text></Text>
+    <Text><LineId>1500059959</LineId><Text>Gracchus Lucius</Text></Text>
+    <Text><LineId>1500059960</LineId><Text>Arbeitskräfte aus Albion</Text></Text>
+    <Text><LineId>1500050121</LineId><Text>Lucius ist seit der Geburt feucht und möchte nicht darüber reden. Er schleppt alle Arbeitskraftstufen Albions zu nahen Wohnhäusern und quatscht dabei bei jedem Schritt.</Text></Text>
+    <Text><LineId>1500059961</LineId><Text>Gracchus Agrippa</Text></Text>
+    <Text><LineId>1500059962</LineId><Text>Arbeitskräfte aus Aegyptus</Text></Text>
+    <Text><LineId>1500050123</LineId><Text>Agrippa besteht zu 40 Prozent aus Sand. Schüttelt man ihn, fallen alle Arbeitskraftstufen von Aegyptus bei den ägyptischen Wohnhäusern heraus.</Text></Text>
+    <Text><LineId>1500059932</LineId><Text>Gracchus Marcellus</Text></Text>
+    <Text><LineId>1500059933</LineId><Text>Drillmeister der Legion</Text></Text>
+    <Text><LineId>1500050056</LineId><Text>Marcellus flüstert in einer Lautstärke, die Amphoren sprengt. Rekrutierungskosten -75 %, Rekrutierungstempo +300 %, und die Truppen werden vor lauter Schreck stärker.</Text></Text>
+    <Text><LineId>1500059910</LineId><Text>Gracchus Duilius</Text></Text>
+    <Text><LineId>1500059911</LineId><Text>Entfesselte Seeherrschaft</Text></Text>
+    <Text><LineId>1500050017</LineId><Text>Duilius beißt andere Schiffe. Rechtlich ist das eine Seetaktik. Jedes Schiff erhält +900 % Rumpf, +200 % Selbstreparatur, +40 Angriff für Bogenschützen, Ballisten und Katapulte, +200 % Reichweite, bessere Genauigkeit, +300 % Tempo, +9 Fracht, +100 Entdeckung, -75 % Unterhalt und -100 % Arbeitskraftbedarf.</Text></Text>
+    <Text><LineId>1500059950</LineId><Text>Gracchus Latinus</Text></Text>
+    <Text><LineId>1500059951</LineId><Text>Latinus flüstert der Erde etwas zu, und die Erde sagt Ja. Einmal pflanzte er eine Sandale und erntete Oliven. Die Insel erhält alle Fruchtbarkeiten und Vorkommen Latiums: Flachs, Weintrauben, Makrelen, Austern, Lavandula, Oliven, Eisen, Purpurschnecken, Sandarak, Mineralien, Marmor, Störe, Gold und Harz.</Text></Text>
+    <Text><LineId>1500059952</LineId><Text>Alle Fruchtbarkeiten Latiums</Text></Text>
+    <Text><LineId>1500059953</LineId><Text>Gracchia Flora</Text></Text>
+    <Text><LineId>1500059954</LineId><Text>Flora redet mit Mooren. Die Moore antworten, meist Klatsch über Biber. Die Insel erhält alle Fruchtbarkeiten und Vorkommen Albions: Flachs, „Ponies“, Gerste, Kräuter, Färberpflanzen, Salzkraut, Kleinvögel, Eisen, Kupfer, Zinn, Granit, Biber, Muscheln, Silber und Harz.</Text></Text>
+    <Text><LineId>1500059955</LineId><Text>Alle Fruchtbarkeiten Albions</Text></Text>
+    <Text><LineId>1500059956</LineId><Text>Gracchia Isidora</Text></Text>
+    <Text><LineId>1500059957</LineId><Text>Isidora nieste auf eine Düne, und jetzt ist sie ein Salat. Die Flusspferde halten sie für ihre Chefin. Die Insel erhält alle Fruchtbarkeiten und Vorkommen von Aegyptus: Flachs, Weintrauben, Lavandula, Oliven, Gerste, Eisen, Mineralien, Kupfer, Zinn, Granit, Sesam, Blaue Lotusblüten, Flusspferde, Granatäpfel und Gold.</Text></Text>
+    <Text><LineId>1500059958</LineId><Text>Alle Fruchtbarkeiten von Aegyptus</Text></Text>
+  </ModOp>
+</ModOps>

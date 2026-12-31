@@ -13,9 +13,29 @@
     "English": "Super Specialists"
   },
   "Description": {
-    "English": "Adds 12 Gracchus specialists with custom portraits, sold by traders and granted by an auto-granted chest. Scipio boosts all residences, Gaius, Lucius, and Agrippa supply each region's workforces, Marcellus upgrades army recruitment and strength, Fulvia speeds up warehouses and trading posts, and Latinus, Flora, and Isidora give an island every fertility of their region."
+    "English": "Adds 12 Gracchus specialists with custom portraits, sold by traders and granted by an auto-granted chest. Scipio boosts all residences, Gaius, Lucius, and Agrippa supply each region's workforces, Marcellus upgrades army recruitment and strength, Fulvia speeds up warehouses and trading posts, and Latinus, Flora, and Isidora     give an island every fertility of their region.",
+        "German": "12 Spezialisten der Gracchen mit eigenen Porträts, erhältlich bei Händlern und aus einer Gratistruhe zu Spielbeginn. Mehr Produktion, Einwohner, Arbeitskräfte, Ladetempo, stärkere Armeen und Schiffe, und drei von ihnen geben einer Insel alle Fruchtbarkeiten ihrer Region.",
+        "French": "12 spécialistes des Gracques avec leurs portraits, vendus par les marchands et offerts dans un coffre en début de partie. Plus de production, d'habitants, de main-d'œuvre, de vitesse de chargement, des armées et navires plus forts, et trois d'entre eux donnent à une île toutes les fertilités de leur région.",
+        "Spanish": "12 especialistas de los Graco con retratos propios, a la venta en los mercaderes y regalados en un cofre al empezar. Más producción, población, mano de obra y velocidad de carga, ejércitos y barcos más fuertes, y tres de ellos dan a una isla todas las fertilidades de su región.",
+        "Italian": "12 specialisti dei Gracchi con ritratti propri, venduti dai mercanti e regalati in un forziere a inizio partita. Più produzione, abitanti, manodopera e velocità di carico, eserciti e navi più forti, e tre di loro danno a un'isola tutte le fertilità della loro regione.",
+        "Polish": "12 specjalistów z rodu Grakchów z własnymi portretami, sprzedawanych przez kupców i rozdawanych w skrzyni na start. Więcej produkcji, mieszkańców, siły roboczej i szybszy załadunek, silniejsze wojska i statki, a trzech z nich daje wyspie wszystkie urodzajności swojego regionu.",
+        "Russian": "12 специалистов из рода Гракхов с собственными портретами: продаются у торговцев и выдаются в сундуке в начале игры. Больше производства, жителей, рабочей силы и быстрее погрузка, сильнее армии и корабли, а трое из них дают острову все плодородности своего региона.",
+        "Japanese": "固有の肖像を持つグラックス家の専門家12人。商人から購入でき、ゲーム開始時の箱でも手に入る。生産性、人口、労働力、積み込み速度が上がり、軍と船が強くなる。3人は島にその地域の全適性を与える。",
+        "Korean": "고유 초상화를 가진 그라쿠스 가문의 전문가 12명. 상인에게서 사거나 게임 시작 상자로 받는다. 생산성, 인구, 노동력, 적재 속도가 오르고 군대와 배가 강해지며, 세 명은 섬에 해당 지역의 모든 비옥도를 준다.",
+        "Chinese": "12位拥有专属肖像的格拉古家族专家，可从商人处购买，开局宝箱也会赠送。提升生产力、人口、劳动力和装卸速度，强化军队与舰船，其中三位能让岛屿获得所在地区的全部肥力。",
+        "Taiwanese": "12位擁有專屬肖像的格拉古家族專家，可向商人購買，開局寶箱也會贈送。提升生產力、人口、勞動力和裝卸速度，強化軍隊與船艦，其中三位能讓島嶼獲得所在地區的全部肥力。"
   },
   "Category": {
-    "English": "Gameplay"
+        "English": "Gameplay",
+        "German": "Spielmechanik",
+        "French": "Gameplay",
+        "Spanish": "Jugabilidad",
+        "Italian": "Gameplay",
+        "Polish": "Rozgrywka",
+        "Russian": "Геймплей",
+        "Japanese": "ゲームプレイ",
+        "Korean": "게임플레이",
+        "Chinese": "玩法",
+        "Taiwanese": "玩法"
   }
 }

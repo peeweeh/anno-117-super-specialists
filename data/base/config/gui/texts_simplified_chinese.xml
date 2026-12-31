@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><LineId>1500059900</LineId><Text>格拉古·提比略</Text></Text>
+    <Text><LineId>1500059901</LineId><Text>生产力150%</Text></Text>
+    <Text><LineId>1500050002</LineId><Text>提比略从春天起就没眨过眼。他能听见颜色，颜色说：干快点。生产力+150%。</Text></Text>
+    <Text><LineId>1500059924</LineId><Text>格拉古·克拉苏</Text></Text>
+    <Text><LineId>1500059925</LineId><Text>生产力350%</Text></Text>
+    <Text><LineId>1500050032</LineId><Text>克拉苏向自己的倒影收房租。倒影出于恐惧，每次都按时交。生产力+350%。</Text></Text>
+    <Text><LineId>1500059908</LineId><Text>格拉古·富尔维娅</Text></Text>
+    <Text><LineId>1500059909</LineId><Text>仓库速度450%</Text></Text>
+    <Text><LineId>1500050014</LineId><Text>富尔维娅挑了一下眉毛，一个搬运工就学会了飞。仓库、粮仓、贸易站和码头的装卸速度+450%。</Text></Text>
+    <Text><LineId>1500059906</LineId><Text>格拉古·西庇阿</Text></Text>
+    <Text><LineId>1500059907</LineId><Text>全体住宅总管</Text></Text>
+    <Text><LineId>1500050011</LineId><Text>西庇阿打败了汉尼拔，后来发现了上下铺，从此再没回头。拉丁姆、阿尔比恩和埃古普托斯的住宅人口+5。没人睡得舒服。</Text></Text>
+    <Text><LineId>1500059902</LineId><Text>格拉古·盖乌斯</Text></Text>
+    <Text><LineId>1500059903</LineId><Text>拉丁姆劳动力</Text></Text>
+    <Text><LineId>1500050005</LineId><Text>盖乌斯有一辆面包车。车没有轮子，但没人告诉他。为附近的拉丁姆住宅提供所有阶层的劳动力。</Text></Text>
+    <Text><LineId>1500059959</LineId><Text>格拉古·卢修斯</Text></Text>
+    <Text><LineId>1500059960</LineId><Text>阿尔比恩劳动力</Text></Text>
+    <Text><LineId>1500050121</LineId><Text>卢修斯打出生起就是潮的，而且拒绝讨论。他一路吧唧吧唧，把阿尔比恩所有阶层的劳动力拖到附近住宅。</Text></Text>
+    <Text><LineId>1500059961</LineId><Text>格拉古·阿格里帕</Text></Text>
+    <Text><LineId>1500059962</LineId><Text>埃古普托斯劳动力</Text></Text>
+    <Text><LineId>1500050123</LineId><Text>阿格里帕有40%是沙子。摇一摇，埃古普托斯所有阶层的劳动力就掉在当地住宅旁边。</Text></Text>
+    <Text><LineId>1500059932</LineId><Text>格拉古·马塞勒斯</Text></Text>
+    <Text><LineId>1500059933</LineId><Text>军团魔鬼教官</Text></Text>
+    <Text><LineId>1500050056</LineId><Text>马塞勒斯的悄悄话能震裂双耳陶罐。招募成本-75%，招募速度+300%，士兵纯靠吓变得更强。</Text></Text>
+    <Text><LineId>1500059910</LineId><Text>格拉古·杜伊利乌斯</Text></Text>
+    <Text><LineId>1500059911</LineId><Text>制海权全开</Text></Text>
+    <Text><LineId>1500050017</LineId><Text>杜伊利乌斯会咬别人的船。从法律上说，这叫海战战术。任意船只获得：船体+900%，自我修复+200%，弓箭手、弩炮和投石机攻击+40，射程+200%，精准度提升，航速+300%，货位+9，探索+100，维护费-75%，所需劳动力-100%。</Text></Text>
+    <Text><LineId>1500059950</LineId><Text>格拉古·拉提努斯</Text></Text>
+    <Text><LineId>1500059951</LineId><Text>拉提努斯对泥土说悄悄话，泥土说好。他曾种下一只凉鞋，收获了橄榄。岛屿获得拉丁姆的全部肥力和矿藏：亚麻、葡萄、鲭鱼、牡蛎、薰衣草、橄榄、铁、骨螺、山达脂、矿物、大理石、鲟鱼、金和树脂。</Text></Text>
+    <Text><LineId>1500059952</LineId><Text>拉丁姆全部肥力</Text></Text>
+    <Text><LineId>1500059953</LineId><Text>格拉基娅·芙洛拉</Text></Text>
+    <Text><LineId>1500059954</LineId><Text>芙洛拉会跟沼泽聊天。沼泽会回话，多半是河狸的八卦。岛屿获得阿尔比恩的全部肥力和矿藏：亚麻、矮马、大麦、药草、染料植物、海蓬菜、小鸟、铁、铜、锡、花岗岩、河狸、贝壳、白银和树脂。</Text></Text>
+    <Text><LineId>1500059955</LineId><Text>阿尔比恩全部肥力</Text></Text>
+    <Text><LineId>1500059956</LineId><Text>格拉基娅·伊西多拉</Text></Text>
+    <Text><LineId>1500059957</LineId><Text>伊西多拉对着沙丘打了个喷嚏，沙丘现在是一盘沙拉。河马们认定她是经理。岛屿获得埃古普托斯的全部肥力和矿藏：亚麻、葡萄、薰衣草、橄榄、大麦、铁、矿物、铜、锡、花岗岩、芝麻、蓝莲花、河马、石榴和金。</Text></Text>
+    <Text><LineId>1500059958</LineId><Text>埃古普托斯全部肥力</Text></Text>
+  </ModOp>
+</ModOps>

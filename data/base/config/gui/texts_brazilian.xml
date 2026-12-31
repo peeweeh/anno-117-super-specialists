@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <Text><LineId>1500059900</LineId><Text>Gracchus Tiberius</Text></Text>
+    <Text><LineId>1500059901</LineId><Text>Produção 150%</Text></Text>
+    <Text><LineId>1500050002</LineId><Text>Tiberius não pisca desde a primavera. Ele ouve as cores, e elas mandam trabalhar mais rápido. Produção +150%.</Text></Text>
+    <Text><LineId>1500059924</LineId><Text>Gracchus Crassus</Text></Text>
+    <Text><LineId>1500059925</LineId><Text>Produção 350%</Text></Text>
+    <Text><LineId>1500050032</LineId><Text>Crassus cobra aluguel do próprio reflexo. Ele paga em dia, por medo. Produção +350%.</Text></Text>
+    <Text><LineId>1500059908</LineId><Text>Gracchus Fulvia</Text></Text>
+    <Text><LineId>1500059909</LineId><Text>Velocidade do armazém 450%</Text></Text>
+    <Text><LineId>1500050014</LineId><Text>Fulvia ergueu uma sobrancelha e um carregador aprendeu a voar. Velocidade de carga em armazéns, celeiros, postos comerciais e píeres +450%.</Text></Text>
+    <Text><LineId>1500059906</LineId><Text>Gracchus Scipio</Text></Text>
+    <Text><LineId>1500059907</LineId><Text>Síndico de todas as moradias</Text></Text>
+    <Text><LineId>1500050011</LineId><Text>Scipio venceu Aníbal, depois descobriu o beliche e nunca mais olhou para trás. +5 habitantes por residência em Latium, Albion e Aegyptus. Ninguém está confortável.</Text></Text>
+    <Text><LineId>1500059902</LineId><Text>Gracchus Gaius</Text></Text>
+    <Text><LineId>1500059903</LineId><Text>Mão de obra de Latium</Text></Text>
+    <Text><LineId>1500050005</LineId><Text>Gaius tem uma van. A van não tem rodas e ninguém contou para ele. Todos os níveis de mão de obra de Latium para as residências próximas.</Text></Text>
+    <Text><LineId>1500059959</LineId><Text>Gracchus Lucius</Text></Text>
+    <Text><LineId>1500059960</LineId><Text>Mão de obra de Albion</Text></Text>
+    <Text><LineId>1500050121</LineId><Text>Lucius é úmido desde que nasceu e não quer falar sobre isso. Ele arrasta todos os níveis de mão de obra de Albion até as residências próximas, fazendo ploc o caminho inteiro.</Text></Text>
+    <Text><LineId>1500059961</LineId><Text>Gracchus Agrippa</Text></Text>
+    <Text><LineId>1500059962</LineId><Text>Mão de obra de Aegyptus</Text></Text>
+    <Text><LineId>1500050123</LineId><Text>Agrippa é 40% areia. Sacuda o homem e todos os níveis de mão de obra de Aegyptus caem perto das residências egípcias.</Text></Text>
+    <Text><LineId>1500059932</LineId><Text>Gracchus Marcellus</Text></Text>
+    <Text><LineId>1500059933</LineId><Text>Instrutor da legião</Text></Text>
+    <Text><LineId>1500050056</LineId><Text>Marcellus sussurra num volume que racha ânforas. Custo de recrutamento -75%, velocidade de recrutamento +300%, e as tropas ficam mais fortes de puro pavor.</Text></Text>
+    <Text><LineId>1500059910</LineId><Text>Gracchus Duilius</Text></Text>
+    <Text><LineId>1500059911</LineId><Text>Domínio naval sem freio</Text></Text>
+    <Text><LineId>1500050017</LineId><Text>Duilius morde outros navios. Legalmente, é tática naval. Qualquer navio ganha +900% de casco, +200% de autorreparo, +40 de ataque de arqueiros, balistas e catapultas, +200% de alcance, mais precisão, +300% de velocidade, +9 de carga, +100 de descoberta, -75% de manutenção e -100% de mão de obra.</Text></Text>
+    <Text><LineId>1500059950</LineId><Text>Gracchus Latinus</Text></Text>
+    <Text><LineId>1500059951</LineId><Text>Latinus sussurra para a terra, e a terra diz sim. Uma vez plantou uma sandália e colheu azeitonas. A ilha ganha todas as fertilidades e jazidas de Latium: linho, uvas, cavala, ostras, lavanda, azeitonas, ferro, caramujos múrex, sandáraca, minerais, mármore, esturjão, ouro e resina.</Text></Text>
+    <Text><LineId>1500059952</LineId><Text>Todas as fertilidades de Latium</Text></Text>
+    <Text><LineId>1500059953</LineId><Text>Gracchia Flora</Text></Text>
+    <Text><LineId>1500059954</LineId><Text>Flora conversa com brejos. Os brejos respondem, quase sempre fofoca sobre castores. A ilha ganha todas as fertilidades e jazidas de Albion: linho, pôneis, cevada, ervas, plantas tintoriais, barrilha, pequenos pássaros, ferro, cobre, estanho, granito, castores, conchas, prata e resina.</Text></Text>
+    <Text><LineId>1500059955</LineId><Text>Todas as fertilidades de Albion</Text></Text>
+    <Text><LineId>1500059956</LineId><Text>Gracchia Isidora</Text></Text>
+    <Text><LineId>1500059957</LineId><Text>Isidora espirrou numa duna e agora ela é uma salada. Os hipopótamos a consideram a gerente. A ilha ganha todas as fertilidades e jazidas de Aegyptus: linho, uvas, lavanda, azeitonas, cevada, ferro, minerais, cobre, estanho, granito, gergelim, lótus azul, hipopótamos, romãs e ouro.</Text></Text>
+    <Text><LineId>1500059958</LineId><Text>Todas as fertilidades de Aegyptus</Text></Text>
+  </ModOp>
+</ModOps>

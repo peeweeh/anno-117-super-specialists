@@ -29,6 +29,8 @@
 
 ## 📦 Install
 
+🌍 In-game text in all 12 game languages.
+
 1. Unzip into `Documents\Anno 117 - Pax Romana\mods`.
 2. Restart the game.
 
