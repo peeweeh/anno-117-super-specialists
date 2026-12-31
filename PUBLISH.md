@@ -30,35 +30,33 @@ Buff warehouses, suspiciously healthy neighbours, two bottomless chests (materia
 - Tags wanted: gameplay, overpowered, warehouses, resources, diplomacy
 - Description:
 ```html
-<p style="text-align: center;"><a href="https://ko-fi.com/mrfixit027"><img src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png" alt="Ko-fi" width="200"></a></p>
-<p style="text-align: center;">🐛 Something odd that is not supposed to be odd? <a href="https://github.com/peeweeh/anno-117-oddities/issues">GitHub Issues</a> 🐛</p>
-<hr>
-<p><strong>The junk drawer of the Roman Empire.</strong> Everything too weird for Super Specialists ended up in here: buff warehouses, suspiciously pleasant neighbours and two chests that never run out.</p>
+<h2 style="text-align: center;">THE JUNK DRAWER OF THE ROMAN EMPIRE</h2>
+<p style="text-align: center;"><strong>Old batteries, a mystery key, and somehow 250,000 Denarii.</strong></p>
 
-<h3>📦 WAREHOUSES THAT LIFT</h3>
+<h3>📦 WAREHOUSES THAT DO LEG DAY</h3>
 <ul>
-<li><strong>Six loading slots from day one</strong> - then 8 at level 2 and 12 at level 3. The queue of angry carts is cancelled</li>
-<li><strong>+50t storage</strong> on every tier. Granaries too. Hoard responsibly (or don't)</li>
-<li><strong>Good neighbours</strong> - homes nearby get +1 Health and +1 Fire Safety. Why does living next to a warehouse make you healthier? We have stopped asking</li>
+<li>6 loading slots from day one, then 8 and 12</li>
+<li>+50t storage, Granaries too</li>
+<li>Homes nearby get +1 Health and +1 Fire Safety. Sardine sheds are medicine now</li>
 </ul>
 
-<h3>🎁 TWO CHESTS WITH NO BOTTOM (granted automatically)</h3>
+<h3>🎁 CHESTS WITH NO BOTTOM</h3>
 <ul>
-<li><strong>Gracchi Materials Care Package</strong> - 100 each of all 13 Construction Materials, every click, delivered to your trading post. Mud Bricks and Limestone Bricks included, for the pharaoh in your life</li>
-<li><strong>Gracchi Treasury</strong> - 250,000 Denarii per click. Where does it come from? Uncle Crassus says "investments" and then leaves the room</li>
+<li><strong>Materials Care Package</strong>: 100 of all 13 construction materials, every use</li>
+<li><strong>Gracchi Treasury</strong>: 250,000 Denarii, every use. Uncle Crassus says "investments" and leaves by the window</li>
 </ul>
 
 <h3>🕊️ AGGRESSIVE FRIENDSHIP</h3>
-<p>Pax Amicitia research makes your nice gestures land much, much harder. Send one trade treaty and they name a child after you. War and feud penalties stay exactly as grumpy as before.</p>
+<p>Send one trade treaty, they name a child after you. Grudges stay exactly as grumpy.</p>
 
-<h3>🧠 THE SERIOUS BIT (we will be quick)</h3>
+<h3>🧠 THE SERIOUS BIT</h3>
 <ul>
-<li>No new game needed. Removing the mod from a save that uses it is not recommended, the chests get separation anxiety</li>
-<li>Works on its own. With <strong>Super Specialists</strong>, use 3.0.0 or newer</li>
-<li>All new GUIDs sit in the registered range 1500050000-1500059999</li>
+<li>Works on existing saves. Removing it later is not recommended</li>
+<li>With Super Specialists, use 3.0.0 or newer</li>
+<li>Bugs: <a href="https://github.com/peeweeh/anno-117-oddities/issues">GitHub Issues</a></li>
 </ul>
 
-<p><strong>This is intentionally overpowered.</strong> Click chest. Get rich. Build Rome in a day and tell the historians to deal with it 🚀</p>
+<p style="text-align: center;"><a href="https://ko-fi.com/mrfixit027"><img src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png" alt="Ko-fi" width="200"></a></p>
 ```
 
 **Media:** Logo: [modio-cover-1.0.0.jpg](https://raw.githubusercontent.com/peeweeh/anno-117-oddities/main/img/modio-cover-1.0.0.jpg)
@@ -90,48 +88,40 @@ First release! The junk drawer is open. Warehouses lift, chests never empty, Unc
 - Tags wanted: specialists, gameplay, balance, overpowered, late-game, traders, buffs
 - Description:
 ```html
-<p style="text-align: center;"><a href="https://ko-fi.com/mrfixit027"><img src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png" alt="Ko-fi" width="200"></a></p>
-<p style="text-align: center;">🐛 Something broke? Tell us on <a href="https://github.com/peeweeh/anno-117-super-specialists/issues">GitHub Issues</a>. Crying in the forum also works, just slower 🐛</p>
-<hr>
-<p><strong>The Gracchi family is back. Balance was not invited. Balance is standing outside in the rain.</strong> Twelve absurdly overpowered relatives and one free chest. Your empire wanted help. It got a family reunion with cheat codes.</p>
+<h2 style="text-align: center;">THE GRACCHI HAVE MOVED IN</h2>
+<p style="text-align: center;"><strong>Twelve relatives. One chest. No balance. They are not paying rent.</strong></p>
 
-<h3>🎭 MEET THE FAMILY (99 Denarii each, 1188 to adopt the lot)</h3>
-<p>Every one of them sat for a brand-new portrait. Some of them would not stop asking for their good side.</p>
+<h3>🎭 YOUR NEW PROBLEMS</h3>
 <ul>
-<li><strong>Tiberius</strong> - Has not blinked since spring. Can hear colours. They say work faster. +150% productivity on every production building on the island</li>
-<li><strong>Crassus</strong> - Charges his own reflection rent. It pays on time, out of fear. +350% productivity, same island-wide reach</li>
-<li><strong>Fulvia</strong> - Raised one eyebrow and a porter achieved flight. We have not got him down. +450% loading speed for warehouses, granaries, trading posts and piers</li>
-<li><strong>Scipio</strong> - Beat Hannibal, then discovered bunk beds and never looked back. +5 population in all 14 residence types. Nobody is comfortable</li>
-<li><strong>Gaius</strong> - Has a van. The van has no wheels and nobody has told him. Every Latium workforce tier for the Latium homes in range</li>
-<li><strong>Lucius</strong> - Damp since birth, will not discuss it. Squelches every Albion workforce tier over to the Albion homes in range</li>
-<li><strong>Agrippa</strong> - 40% sand by volume. Shake him and every Aegyptus workforce tier falls out near the Aegyptus homes</li>
-<li><strong>Marcellus</strong> - His whisper cracks amphorae. His shout is classified. -75% recruitment cost, +300% recruitment speed, +100% troop health, morale and movement, and +100 offense, defense, armor, shields and attack speed</li>
-<li><strong>Duilius</strong> - Bites other ships. Legally, that is a naval tactic.  +900% hull, +200% self-repair, +40 archer, ballista and catapult offense, +200% weapon range, +100 accuracy, +300% speed, +9 cargo, +100 discovery, -75% maintenance and -100% workforce upkeep</li>
+<li><strong>Tiberius</strong>, has not blinked since spring: +150% productivity</li>
+<li><strong>Crassus</strong>, charges his own reflection rent: +350% productivity</li>
+<li><strong>Fulvia</strong>, her eyebrow launches porters: +450% loading speed (warehouses, granaries, trading posts, piers)</li>
+<li><strong>Scipio</strong>, discovered bunk beds: +5 population in all 14 residences</li>
+<li><strong>Gaius</strong>, his van has no wheels: Latium workforce</li>
+<li><strong>Lucius</strong>, damp since birth: Albion workforce</li>
+<li><strong>Agrippa</strong>, 40% sand: Aegyptus workforce</li>
+<li><strong>Marcellus</strong>, his whisper cracks amphorae: -75% recruit cost, +300% recruit speed, much tougher troops</li>
+<li><strong>Duilius</strong>, bites other ships: +900% hull, +300% speed, +9 cargo and plenty more violence</li>
 </ul>
 
 <h3>🌱 THE GREEN THUMBS (new and experimental)</h3>
 <ul>
-<li><strong>Latinus</strong> - Whispers to dirt, and dirt says yes. Once planted a sandal and got olives. All 14 Latium fertilities and lodes at 100%</li>
-<li><strong>Flora</strong> (formerly Britannicus) - Talks to bogs. The bogs talk back, mostly beaver gossip. All 15 Albion fertilities and lodes</li>
-<li><strong>Isidora</strong> (formerly Aegyptius) - Sneezed on a sand dune, now it is a salad. Hippos consider her their manager. All 15 Aegyptus fertilities and lodes</li>
+<li><strong>Latinus</strong>, planted a sandal, got olives: all 14 Latium fertilities and lodes</li>
+<li><strong>Flora</strong>, gossips with bogs: all 15 Albion fertilities and lodes</li>
+<li><strong>Isidora</strong>, managed by no one, manages hippos: all 15 Aegyptus fertilities and lodes</li>
 </ul>
-<p>They hand fertility to the buildings that need it, island-wide. Mines and quarries still need their mountain slots, because even legends cannot grow a mountain. This trio is brand new, so if something sprouts where it shouldn't, tell us on GitHub.</p>
 
-<h3>🎁 FREE STUFF, THE BEST KIND OF STUFF</h3>
+<h3>🎁 GETTING THEM</h3>
+<p>The <strong>Gracchi Legacy Chest</strong> arrives at game start with everyone inside, including <strong>five</strong> Duilius. Yes, they were in a box. They are fine. Also sold by traders for 99 Denarii.</p>
+
+<h3>🧠 THE SERIOUS BIT</h3>
 <ul>
-<li><strong>Gracchi Legacy Chest</strong> - turns up when your game starts, containing the whole family. Yes, they were in a chest. No, they are not upset. Includes <strong>five</strong> Duilius, because one death boat is a hobby and five is a lifestyle</li>
-</ul>
-<p>Prefer retail therapy? Every relative is also on sale at the traders for 99 Denarii.</p>
-
-<h3>🧠 THE SERIOUS BIT (we will be quick)</h3>
-<ul>
-<li><strong>Coming from v2.x?</strong> The warehouse storage, loading slots, materials chest and diplomacy boost moved out to <a href="https://github.com/peeweeh/anno-117-oddities">Oddities</a>. Update both together, or your warehouses will feel personally abandoned</li>
-<li><strong>Coming from v1.x?</strong> The roster was rebuilt, so specialists from v1.0.4 and earlier did not make the trip. Pour one out</li>
-<li>No relatives at the traders? A mod that replaces trader item pools (all-items-at-traders style) may have shoved ours off the shelf. Check mod-loader.log</li>
-<li>All new GUIDs sit in the registered range 1500050000-1500059999. The family is chaotic, but it parks in its own space</li>
+<li>From v2.x: warehouses and chests moved to <a href="https://github.com/peeweeh/anno-117-oddities">Oddities</a>. Update both</li>
+<li>From v1.x: old specialists are not kept</li>
+<li>Bugs: <a href="https://github.com/peeweeh/anno-117-super-specialists/issues">GitHub Issues</a></li>
 </ul>
 
-<p><strong>This is intentionally, shamelessly overpowered.</strong> Buy a Gracchus, ascend to godhood, and act surprised 🚀</p>
+<p style="text-align: center;"><a href="https://ko-fi.com/mrfixit027"><img src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png" alt="Ko-fi" width="200"></a></p>
 ```
 
 **Media:** Logo: leave as it is. Gallery: add [modio-banner-2.3.0.jpg](https://raw.githubusercontent.com/peeweeh/anno-117-super-specialists/main/img/modio-banner-2.3.0.jpg), [modio-sales-3.0.0.jpg](https://raw.githubusercontent.com/peeweeh/anno-117-super-specialists/main/img/modio-sales-3.0.0.jpg). Remove the older sales card from the gallery, it lists features that moved.
@@ -163,44 +153,26 @@ One number to rule them all: all 33 crop fields and reed gatherers get a module 
 - Tags wanted: gameplay, farming, quality-of-life
 - Description:
 ```html
-<p style="text-align: center;"><a href="https://ko-fi.com/mrfixit027"><img src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png" alt="Ko-fi" width="200"></a></p>
-<p style="text-align: center;">🐛 Field misbehaving? Snitch on it at <a href="https://github.com/peeweeh/anno-117-super-fertility/issues">GitHub Issues</a> 🐛</p>
-<hr>
-<p><strong>One number to rule them all: 64.</strong> Every crop field and reed gatherer now shares the same module limit. Your spreadsheet-loving soul can finally rest.</p>
+<h2 style="text-align: center;">64. THAT IS THE MOD.</h2>
+<p style="text-align: center;"><strong>Every crop field gets the same number. Equality, but only for turnips.</strong></p>
 
 <h3>🌾 WHAT YOU GET</h3>
 <ul>
-<li><strong>Module limit 64</strong> on all 33 crop fields and reed gatherers across Latium, Albion and Aegyptus</li>
-<li><strong>Total crop equality</strong> - wheat, barley, olives, lavender, reeds. No favourites. Plan one layout, stamp it everywhere</li>
-<li><strong>Only the limits change</strong> - production, costs and everything else stay vanilla. Your farmers have not noticed a thing, except all the walking</li>
+<li>Module limit 64 on all 33 crop fields and reed gatherers, in all three regions</li>
+<li>One farm layout, stamped forever</li>
+<li>Production and costs stay vanilla. Your farmers only notice the walking</li>
 </ul>
 
-<h3>🎯 WHO GETS THE 64</h3>
+<h3>🔍 FINE PRINT</h3>
 <ul>
-<li>Barley, Wheat, Oat, Hemp and Sesame fields, Aegyptus floodplain variants included</li>
-<li>Lavender, Flax, Dye Plant, Herb, Sandarac and Grape fields</li>
-<li>Olive Growers and Pomegranate Farms</li>
-<li>Reed Gatherers in Albion and Aegyptus, standing proudly in the muck</li>
+<li>Big farms get a haircut (vanilla goes up to 180). The Lavender has taken it badly</li>
+<li>The few farms capped at 60 get a small glow-up</li>
+<li>Pastures and Blue Lotus are untouched. 64 lotus plots was less a farm, more an ocean</li>
+<li>Ceres +50% still stacks: 96</li>
+<li>Bugs: <a href="https://github.com/peeweeh/anno-117-super-fertility/issues">GitHub Issues</a></li>
 </ul>
 
-<h3>🔍 THE FINE PRINT (honesty, how shocking)</h3>
-<ul>
-<li>Vanilla caps run from 60 to 180, so 64 is a <strong>haircut</strong> for the big ones (Wheat 140, Olives 160, Lavender 180). The Lavender has taken it badly</li>
-<li>Roman Hemp, Albion Herbs and the Riverbank Hemp and Oat variants (all 60) get a little boost</li>
-<li>Animal pastures and Blue Lotus keep their vanilla 3-5 big plots. We tried 64 Blue Lotus plots. It was less a farm, more an ocean</li>
-<li>The Ceres +50% blessing still stacks on top, so 64 becomes 96. Ceres does not care about your tidy layout</li>
-</ul>
-<p>The full table of GUIDs and vanilla limits is on GitHub, for those who like to check our homework.</p>
-
-<h3>✨ WHY YOU WANT IT</h3>
-<ul>
-<li>Predictable layouts - one cap for every farm</li>
-<li>Save compatible - drop it in anytime</li>
-<li>Plays nicely with others - small, clean ModOps</li>
-<li>Not really a cheat - it only touches module limits, officer</li>
-</ul>
-
-<p>Enable it, place your fields and let the 64 do the talking 🌾</p>
+<p style="text-align: center;"><a href="https://ko-fi.com/mrfixit027"><img src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png" alt="Ko-fi" width="200"></a></p>
 ```
 
 **Media:** Logo: leave as it is. Gallery: add [modio-banner-1.5.0.jpg](https://raw.githubusercontent.com/peeweeh/anno-117-super-fertility/main/img/modio-banner-1.5.0.jpg), [modio-sales-1.6.0.jpg](https://raw.githubusercontent.com/peeweeh/anno-117-super-fertility/main/img/modio-sales-1.6.0.jpg)
@@ -232,35 +204,27 @@ Your trade ships skipped leg day. Not anymore: Pentecenter and Nile ship get 9 c
 - Tags wanted: ships, trade, pentecenter, nile, overpowered, quality-of-life, naval, economy
 - Description:
 ```html
+<h2 style="text-align: center;">YOUR TRADE SHIPS SKIPPED LEG DAY</h2>
+<p style="text-align: center;"><strong>Now the Pentecenter and the Nile ship haul like they owe someone money.</strong></p>
+
+<h3>🚢 THE NUMBERS</h3>
+<ul>
+<li>📦 9 cargo slots (vanilla 3). Bring the whole bakery</li>
+<li>⚡ Speed 30 (vanilla 4.77). Your wheat is already in Albion</li>
+<li>🔄 Acceleration and deceleration 3 (vanilla 1 and 2)</li>
+<li>⏱️ 10-second build (vanilla 300). Now you have too much fleet</li>
+<li>🔃 Rotation 50 (vanilla 75 and 60). Corners like a sofa going up stairs</li>
+<li>❤️ Health stays vanilla. Pirates remain rude</li>
+</ul>
+
+<h3>🧠 THE SERIOUS BIT</h3>
+<ul>
+<li>Build a new ship. Old ones keep old stats</li>
+<li>Other ships are untouched</li>
+<li>Bugs: <a href="https://github.com/peeweeh/anno-117-super-pertecenter/issues">GitHub Issues</a></li>
+</ul>
+
 <p style="text-align: center;"><a href="https://ko-fi.com/mrfixit027"><img src="https://storage.ko-fi.com/cdn/brandasset/kofi_button_red.png" alt="Ko-fi" width="200"></a></p>
-<p style="text-align: center;">🐛 Ship doing something un-shiplike? Report it on <a href="https://github.com/peeweeh/anno-117-super-pertecenter/issues">GitHub Issues</a> 🐛</p>
-<hr>
-<p><strong>Your trade ships have been skipping leg day. Not anymore.</strong> The civilian <strong>Pentecenter</strong> (GUID 37222) and the Nile's <strong>Epholkion</strong> (GUID 154038) now haul like they owe someone money. Every other ship stays vanilla and quietly jealous.</p>
-
-<h3>🚢 THE NUMBERS (please hold on to something)</h3>
-<ul>
-<li><strong>📦 Cargo slots: 9</strong> (vanilla 3) - triple the hold. Bring the whole bakery</li>
-<li><strong>⚡ Speed: 30.0</strong> (vanilla 4.77) - blink and your wheat is in Albion, filing for residency</li>
-<li><strong>🔄 Acceleration 3, deceleration 3</strong> (vanilla 1 and 2) - off the line like a chariot, stops on a denarius</li>
-<li><strong>⏱️ Build time: 10 seconds</strong> (vanilla 300) - need a fleet? You now have a fleet. You now have too much fleet</li>
-<li><strong>❤️ Health: vanilla</strong> (500) - fast is not the same as tough. Pirates still exist and they are still rude</li>
-<li><strong>🔧 Module slots: 2</strong> - room for accessories</li>
-<li><strong>🔃 Rotation speed: 50</strong> (vanilla 75 and 60) - takes corners like a sofa going up stairs</li>
-</ul>
-<p>Build a <strong>fresh ship</strong> after enabling the mod. Your old ones are set in their ways and keep their old stats.</p>
-
-<h3>✨ WHY YOU WANT IT</h3>
-<ul>
-<li>Waiting for slow trade ships is officially cancelled</li>
-<li>Only the Pentecenter and the Nile ship change - your warships are untouched</li>
-<li>Save compatible - drop it in anytime</li>
-<li>Plays nicely with others - small, clean ModOps</li>
-</ul>
-
-<h3>⚖️ TOO SPICY?</h3>
-<p><strong>This is intentionally overpowered.</strong> If your captains start getting nosebleeds, open assets.xml and dial it down: speed to 6-8, cargo to 6-7.</p>
-
-<p>Enable the mod and watch your trade routes get ridiculous ⚡🚢</p>
 ```
 
 **Media:** Logo: leave as it is. Gallery: add [modio-banner-1.3.0.jpg](https://raw.githubusercontent.com/peeweeh/anno-117-super-pertecenter/main/img/modio-banner-1.3.0.jpg), [modio-sales-1.3.0.jpg](https://raw.githubusercontent.com/peeweeh/anno-117-super-pertecenter/main/img/modio-sales-1.3.0.jpg)
